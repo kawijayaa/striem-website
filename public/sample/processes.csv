@@ -1,0 +1,846 @@
+Started,Host,User,Parent,Image,CommandLine
+2026-11-17T06:30:00.000Z,HL-WS-06,farid.nasser,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T06:30:00.000Z,HL-WS-07,gwen.lloyd,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T06:30:00.000Z,HL-WS-03,cleo.marsh,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T06:30:00.000Z,HL-WS-12,liam.doyle,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T06:30:00.000Z,HL-WS-11,kira.holt,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T06:30:00.000Z,HL-WS-10,jonas.weber,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T06:40:59.461Z,HL-WS-11,kira.holt,explorer.exe,teams.exe,teams.exe
+2026-11-17T06:48:27.057Z,HL-WS-11,kira.holt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T06:48:44.168Z,HL-WS-08,hugo.brandt,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T06:50:18.603Z,HL-WS-06,farid.nasser,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T06:52:34.815Z,HL-WS-02,ben.okafor,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T07:13:09.010Z,HL-WS-11,kira.holt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T07:17:11.001Z,HL-WS-11,kira.holt,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T07:20:46.352Z,HL-WS-08,hugo.brandt,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T07:25:20.981Z,HL-WS-10,jonas.weber,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T07:26:44.478Z,HL-WS-12,liam.doyle,explorer.exe,teams.exe,teams.exe
+2026-11-17T07:27:19.371Z,HL-WS-04,dev.anand,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T07:57:25.646Z,HL-WS-04,dev.anand,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T07:59:25.572Z,HL-WS-11,kira.holt,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T08:01:08.081Z,HL-WS-05,elin.strand,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T08:03:40.469Z,HL-WS-03,cleo.marsh,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T08:03:44.197Z,HL-WS-08,hugo.brandt,explorer.exe,teams.exe,teams.exe
+2026-11-17T08:04:51.432Z,HL-WS-06,farid.nasser,explorer.exe,teams.exe,teams.exe
+2026-11-17T08:06:08.088Z,HL-WS-04,dev.anand,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T08:06:28.886Z,HL-WS-07,gwen.lloyd,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T08:06:45.791Z,HL-WS-04,dev.anand,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T08:07:58.176Z,HL-WS-12,liam.doyle,explorer.exe,teams.exe,teams.exe
+2026-11-17T08:09:14.194Z,HL-WS-08,hugo.brandt,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T08:14:19.108Z,HL-WS-11,kira.holt,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T08:14:26.637Z,HL-WS-02,ben.okafor,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T08:15:17.974Z,HL-WS-02,ben.okafor,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T08:15:58.825Z,HL-WS-10,jonas.weber,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T08:21:26.315Z,HL-WS-02,ben.okafor,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T08:22:04.222Z,HL-WS-06,farid.nasser,explorer.exe,teams.exe,teams.exe
+2026-11-17T08:23:04.527Z,HL-WS-11,kira.holt,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T08:23:17.965Z,HL-WS-01,ada.quill,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T08:24:06.503Z,HL-WS-01,ada.quill,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T08:24:24.005Z,HL-WS-06,farid.nasser,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T08:27:18.752Z,HL-WS-10,jonas.weber,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T08:28:57.449Z,HL-WS-07,gwen.lloyd,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T08:29:28.378Z,HL-WS-10,jonas.weber,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T08:31:01.767Z,HL-WS-09,iris.tan,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T08:32:53.883Z,HL-WS-06,farid.nasser,explorer.exe,teams.exe,teams.exe
+2026-11-17T08:32:55.813Z,HL-WS-07,gwen.lloyd,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T08:33:29.856Z,HL-WS-12,liam.doyle,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T08:36:37.361Z,HL-WS-07,gwen.lloyd,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T08:38:00.479Z,HL-WS-07,gwen.lloyd,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T08:39:47.439Z,HL-WS-09,iris.tan,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T08:40:22.776Z,HL-WS-05,elin.strand,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T08:41:15.480Z,HL-WS-07,gwen.lloyd,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T08:41:32.398Z,HL-WS-06,farid.nasser,explorer.exe,teams.exe,teams.exe
+2026-11-17T08:42:29.403Z,HL-WS-12,liam.doyle,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T08:42:44.497Z,HL-WS-11,kira.holt,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T08:43:17.307Z,HL-WS-04,dev.anand,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T08:43:22.537Z,HL-WS-01,ada.quill,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T08:44:38.976Z,HL-WS-04,dev.anand,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T08:45:05.696Z,HL-WS-04,dev.anand,explorer.exe,teams.exe,teams.exe
+2026-11-17T08:47:24.703Z,HL-WS-11,kira.holt,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T08:47:41.153Z,HL-WS-03,cleo.marsh,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T08:48:54.832Z,HL-WS-08,hugo.brandt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T08:49:07.162Z,HL-WS-01,ada.quill,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T08:51:16.223Z,HL-WS-01,ada.quill,explorer.exe,teams.exe,teams.exe
+2026-11-17T08:57:12.546Z,HL-WS-01,ada.quill,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T08:57:46.861Z,HL-WS-05,elin.strand,explorer.exe,teams.exe,teams.exe
+2026-11-17T08:57:47.454Z,HL-WS-02,ben.okafor,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T08:59:02.068Z,HL-WS-03,cleo.marsh,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T09:00:08.248Z,HL-WS-07,gwen.lloyd,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T09:00:49.268Z,HL-WS-06,farid.nasser,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T09:01:06.232Z,HL-WS-03,cleo.marsh,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T09:02:28.855Z,HL-WS-11,kira.holt,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T09:04:08.122Z,HL-WS-02,ben.okafor,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T09:04:18.714Z,HL-WS-10,jonas.weber,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T09:04:22.759Z,HL-WS-04,dev.anand,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T09:04:24.553Z,HL-WS-05,elin.strand,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T09:04:58.914Z,HL-WS-01,ada.quill,explorer.exe,teams.exe,teams.exe
+2026-11-17T09:06:44.076Z,HL-WS-09,iris.tan,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T09:07:45.083Z,HL-WS-09,iris.tan,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T09:07:57.012Z,HL-WS-11,kira.holt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T09:08:53.733Z,HL-WS-02,ben.okafor,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T09:09:01.789Z,HL-WS-02,ben.okafor,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T09:09:41.757Z,HL-WS-10,jonas.weber,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T09:10:49.659Z,HL-WS-12,liam.doyle,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T09:11:02.792Z,HL-WS-12,liam.doyle,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T09:12:02.267Z,HL-WS-11,kira.holt,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T09:15:45.882Z,HL-WS-11,kira.holt,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T09:16:02.045Z,HL-WS-09,iris.tan,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T09:16:19.924Z,HL-WS-03,cleo.marsh,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T09:24:48.437Z,HL-WS-01,ada.quill,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T09:25:54.907Z,HL-WS-01,ada.quill,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T09:26:24.986Z,HL-WS-09,iris.tan,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T09:26:49.333Z,HL-WS-12,liam.doyle,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T09:29:58.125Z,HL-WS-06,farid.nasser,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T09:30:03.003Z,HL-WS-08,hugo.brandt,explorer.exe,teams.exe,teams.exe
+2026-11-17T09:30:37.779Z,HL-WS-03,cleo.marsh,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T09:31:15.013Z,HL-WS-06,farid.nasser,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T09:32:22.956Z,HL-WS-06,farid.nasser,explorer.exe,teams.exe,teams.exe
+2026-11-17T09:35:57.758Z,HL-WS-04,dev.anand,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T09:36:49.828Z,HL-WS-10,jonas.weber,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T09:37:09.476Z,HL-WS-04,dev.anand,explorer.exe,teams.exe,teams.exe
+2026-11-17T09:38:51.623Z,HL-WS-12,liam.doyle,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T09:39:12.208Z,HL-WS-03,cleo.marsh,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T09:39:41.010Z,HL-WS-07,gwen.lloyd,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T09:39:46.088Z,HL-WS-08,hugo.brandt,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T09:40:34.091Z,HL-WS-01,ada.quill,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T09:41:22.327Z,HL-WS-01,ada.quill,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T09:41:39.561Z,HL-WS-04,dev.anand,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T09:42:09.002Z,HL-WS-03,cleo.marsh,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T09:43:23.735Z,HL-WS-01,ada.quill,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T09:44:12.000Z,HL-WS-09,iris.tan,outlook.exe,excel.exe,excel.exe Remittance-Nov.xlsm
+2026-11-17T09:44:23.635Z,HL-WS-12,liam.doyle,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T09:44:33.838Z,HL-WS-03,cleo.marsh,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T09:44:37.000Z,HL-WS-09,iris.tan,excel.exe,powershell.exe,powershell.exe -w hidden -enc SQBFAFgA
+2026-11-17T09:45:03.000Z,HL-WS-09,iris.tan,powershell.exe,whoami.exe,whoami.exe /all
+2026-11-17T09:45:09.890Z,HL-WS-06,farid.nasser,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T09:45:20.307Z,HL-WS-04,dev.anand,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T09:45:28.239Z,HL-WS-10,jonas.weber,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T09:45:41.851Z,HL-WS-10,jonas.weber,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T09:45:51.305Z,HL-WS-11,kira.holt,explorer.exe,teams.exe,teams.exe
+2026-11-17T09:46:05.879Z,HL-WS-08,hugo.brandt,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T09:46:20.000Z,HL-WS-09,iris.tan,powershell.exe,schtasks.exe,schtasks.exe /create /tn OneSync /sc minute /mo 10 /tr updater.exe
+2026-11-17T09:48:37.179Z,HL-WS-03,cleo.marsh,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T09:49:13.802Z,HL-WS-07,gwen.lloyd,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T09:49:28.861Z,HL-WS-10,jonas.weber,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T09:49:54.553Z,HL-WS-06,farid.nasser,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T09:50:29.357Z,HL-WS-12,liam.doyle,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T09:52:36.370Z,HL-WS-05,elin.strand,explorer.exe,teams.exe,teams.exe
+2026-11-17T09:52:55.617Z,HL-WS-10,jonas.weber,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T09:53:37.175Z,HL-WS-02,ben.okafor,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T09:53:38.655Z,HL-WS-05,elin.strand,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T09:54:43.780Z,HL-WS-09,iris.tan,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T09:58:35.391Z,HL-WS-04,dev.anand,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T09:59:18.854Z,HL-WS-09,iris.tan,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T09:59:25.811Z,HL-WS-08,hugo.brandt,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T09:59:33.241Z,HL-WS-03,cleo.marsh,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T10:00:33.368Z,HL-WS-10,jonas.weber,explorer.exe,teams.exe,teams.exe
+2026-11-17T10:01:48.890Z,HL-WS-11,kira.holt,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T10:02:00.435Z,HL-WS-07,gwen.lloyd,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T10:02:56.273Z,HL-WS-04,dev.anand,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T10:03:14.702Z,HL-WS-07,gwen.lloyd,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T10:04:46.737Z,HL-WS-03,cleo.marsh,explorer.exe,teams.exe,teams.exe
+2026-11-17T10:06:00.744Z,HL-WS-04,dev.anand,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T10:06:10.226Z,HL-WS-11,kira.holt,explorer.exe,teams.exe,teams.exe
+2026-11-17T10:06:32.581Z,HL-WS-07,gwen.lloyd,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T10:07:24.713Z,HL-WS-08,hugo.brandt,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T10:08:30.408Z,HL-WS-05,elin.strand,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T10:08:57.412Z,HL-WS-10,jonas.weber,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T10:09:12.921Z,HL-WS-01,ada.quill,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T10:09:30.512Z,HL-WS-02,ben.okafor,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T10:09:49.319Z,HL-WS-05,elin.strand,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T10:10:26.133Z,HL-WS-10,jonas.weber,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T10:12:27.591Z,HL-WS-01,ada.quill,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T10:12:32.062Z,HL-WS-02,ben.okafor,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T10:12:40.850Z,HL-WS-07,gwen.lloyd,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T10:12:55.000Z,HL-WS-09,iris.tan,powershell.exe,rar.exe,rar.exe a -hp payroll.rar C:\Shares\Payroll
+2026-11-17T10:13:12.288Z,HL-WS-03,cleo.marsh,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T10:14:18.888Z,HL-WS-03,cleo.marsh,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T10:14:37.634Z,HL-WS-04,dev.anand,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T10:16:11.731Z,HL-WS-11,kira.holt,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T10:16:49.585Z,HL-WS-01,ada.quill,explorer.exe,teams.exe,teams.exe
+2026-11-17T10:18:16.754Z,HL-WS-08,hugo.brandt,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T10:18:51.843Z,HL-WS-04,dev.anand,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T10:19:03.526Z,HL-WS-04,dev.anand,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T10:19:15.483Z,HL-WS-01,ada.quill,explorer.exe,teams.exe,teams.exe
+2026-11-17T10:19:43.935Z,HL-WS-03,cleo.marsh,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T10:20:49.432Z,HL-WS-08,hugo.brandt,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T10:21:39.946Z,HL-WS-01,ada.quill,explorer.exe,teams.exe,teams.exe
+2026-11-17T10:21:52.908Z,HL-WS-12,liam.doyle,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T10:23:35.887Z,HL-WS-08,hugo.brandt,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T10:23:42.211Z,HL-WS-02,ben.okafor,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T10:23:57.522Z,HL-WS-07,gwen.lloyd,explorer.exe,teams.exe,teams.exe
+2026-11-17T10:24:17.462Z,HL-WS-08,hugo.brandt,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T10:24:48.520Z,HL-WS-12,liam.doyle,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T10:25:36.326Z,HL-WS-07,gwen.lloyd,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T10:25:49.739Z,HL-WS-03,cleo.marsh,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T10:26:21.473Z,HL-WS-10,jonas.weber,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T10:26:31.460Z,HL-WS-03,cleo.marsh,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T10:26:38.021Z,HL-WS-08,hugo.brandt,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T10:26:52.034Z,HL-WS-11,kira.holt,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T10:28:16.051Z,HL-WS-09,iris.tan,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T10:28:18.146Z,HL-WS-12,liam.doyle,explorer.exe,teams.exe,teams.exe
+2026-11-17T10:29:09.496Z,HL-WS-09,iris.tan,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T10:29:24.645Z,HL-WS-02,ben.okafor,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T10:29:45.599Z,HL-WS-02,ben.okafor,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T10:30:06.504Z,HL-WS-08,hugo.brandt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T10:30:22.727Z,HL-WS-06,farid.nasser,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T10:31:01.805Z,HL-WS-02,ben.okafor,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T10:31:15.331Z,HL-WS-01,ada.quill,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T10:31:19.570Z,HL-WS-08,hugo.brandt,explorer.exe,teams.exe,teams.exe
+2026-11-17T10:31:27.463Z,HL-WS-04,dev.anand,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T10:31:59.051Z,HL-WS-12,liam.doyle,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T10:32:34.492Z,HL-WS-07,gwen.lloyd,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T10:32:39.204Z,HL-WS-08,hugo.brandt,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T10:33:02.887Z,HL-WS-09,iris.tan,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T10:33:45.125Z,HL-WS-03,cleo.marsh,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T10:33:49.178Z,HL-WS-11,kira.holt,explorer.exe,teams.exe,teams.exe
+2026-11-17T10:34:03.374Z,HL-WS-07,gwen.lloyd,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T10:34:37.896Z,HL-WS-03,cleo.marsh,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T10:34:52.740Z,HL-WS-01,ada.quill,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T10:35:42.861Z,HL-WS-09,iris.tan,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T10:36:00.975Z,HL-WS-06,farid.nasser,explorer.exe,teams.exe,teams.exe
+2026-11-17T10:36:15.567Z,HL-WS-10,jonas.weber,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T10:36:26.885Z,HL-WS-05,elin.strand,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T10:36:37.376Z,HL-WS-05,elin.strand,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T10:37:04.126Z,HL-WS-11,kira.holt,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T10:37:10.825Z,HL-WS-04,dev.anand,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T10:37:25.425Z,HL-WS-05,elin.strand,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T10:37:55.384Z,HL-WS-06,farid.nasser,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T10:38:09.907Z,HL-WS-11,kira.holt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T10:38:53.680Z,HL-WS-04,dev.anand,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T10:38:54.700Z,HL-WS-01,ada.quill,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T10:38:57.329Z,HL-WS-09,iris.tan,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T10:39:22.181Z,HL-WS-12,liam.doyle,explorer.exe,teams.exe,teams.exe
+2026-11-17T10:39:22.715Z,HL-WS-08,hugo.brandt,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T10:39:32.563Z,HL-WS-01,ada.quill,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T10:40:00.676Z,HL-WS-10,jonas.weber,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T10:40:04.916Z,HL-WS-04,dev.anand,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T10:40:12.671Z,HL-WS-01,ada.quill,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T10:41:12.172Z,HL-WS-04,dev.anand,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T10:41:30.583Z,HL-WS-08,hugo.brandt,explorer.exe,teams.exe,teams.exe
+2026-11-17T10:42:05.613Z,HL-WS-05,elin.strand,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T10:42:11.176Z,HL-WS-03,cleo.marsh,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T10:42:30.060Z,HL-WS-03,cleo.marsh,explorer.exe,teams.exe,teams.exe
+2026-11-17T10:42:49.078Z,HL-WS-02,ben.okafor,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T10:43:47.991Z,HL-WS-02,ben.okafor,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T10:43:49.466Z,HL-WS-05,elin.strand,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T10:44:10.436Z,HL-WS-10,jonas.weber,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T10:46:28.481Z,HL-WS-05,elin.strand,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T10:47:06.329Z,HL-WS-09,iris.tan,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T10:47:08.425Z,HL-WS-01,ada.quill,explorer.exe,teams.exe,teams.exe
+2026-11-17T10:48:01.853Z,HL-WS-12,liam.doyle,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T10:49:35.095Z,HL-WS-01,ada.quill,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T10:49:36.856Z,HL-WS-07,gwen.lloyd,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T10:50:09.816Z,HL-WS-05,elin.strand,explorer.exe,teams.exe,teams.exe
+2026-11-17T10:50:28.274Z,HL-WS-10,jonas.weber,explorer.exe,teams.exe,teams.exe
+2026-11-17T10:50:41.762Z,HL-WS-12,liam.doyle,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T10:51:34.816Z,HL-WS-08,hugo.brandt,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T10:51:52.602Z,HL-WS-02,ben.okafor,explorer.exe,teams.exe,teams.exe
+2026-11-17T10:54:01.190Z,HL-WS-11,kira.holt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T10:54:12.058Z,HL-WS-07,gwen.lloyd,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T10:54:22.474Z,HL-WS-11,kira.holt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T10:55:12.221Z,HL-WS-10,jonas.weber,explorer.exe,teams.exe,teams.exe
+2026-11-17T10:55:27.771Z,HL-WS-04,dev.anand,explorer.exe,teams.exe,teams.exe
+2026-11-17T10:56:59.373Z,HL-WS-06,farid.nasser,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T10:57:04.662Z,HL-WS-03,cleo.marsh,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T10:57:22.712Z,HL-WS-12,liam.doyle,explorer.exe,teams.exe,teams.exe
+2026-11-17T10:57:50.390Z,HL-WS-09,iris.tan,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T10:58:40.947Z,HL-WS-11,kira.holt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T10:59:29.916Z,HL-WS-06,farid.nasser,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T11:00:02.551Z,HL-WS-07,gwen.lloyd,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T11:01:04.428Z,HL-WS-09,iris.tan,explorer.exe,teams.exe,teams.exe
+2026-11-17T11:01:16.538Z,HL-WS-08,hugo.brandt,explorer.exe,teams.exe,teams.exe
+2026-11-17T11:01:23.129Z,HL-WS-02,ben.okafor,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T11:01:31.616Z,HL-WS-08,hugo.brandt,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T11:01:38.232Z,HL-WS-07,gwen.lloyd,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T11:02:27.742Z,HL-WS-10,jonas.weber,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T11:02:32.510Z,HL-WS-02,ben.okafor,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T11:02:46.517Z,HL-WS-07,gwen.lloyd,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T11:03:01.307Z,HL-WS-06,farid.nasser,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T11:03:29.079Z,HL-WS-08,hugo.brandt,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T11:03:41.324Z,HL-WS-01,ada.quill,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T11:03:45.564Z,HL-WS-11,kira.holt,explorer.exe,teams.exe,teams.exe
+2026-11-17T11:04:16.544Z,HL-WS-10,jonas.weber,explorer.exe,teams.exe,teams.exe
+2026-11-17T11:04:51.330Z,HL-WS-07,gwen.lloyd,explorer.exe,teams.exe,teams.exe
+2026-11-17T11:05:34.996Z,HL-WS-02,ben.okafor,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T11:06:46.879Z,HL-WS-03,cleo.marsh,explorer.exe,teams.exe,teams.exe
+2026-11-17T11:06:54.597Z,HL-WS-12,liam.doyle,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T11:07:46.911Z,HL-WS-03,cleo.marsh,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T11:08:46.800Z,HL-WS-05,elin.strand,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T11:08:53.266Z,HL-WS-08,hugo.brandt,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T11:08:53.897Z,HL-WS-10,jonas.weber,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T11:09:17.309Z,HL-WS-02,ben.okafor,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T11:09:40.842Z,HL-WS-10,jonas.weber,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T11:09:47.826Z,HL-WS-04,dev.anand,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T11:10:02.181Z,HL-WS-07,gwen.lloyd,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T11:10:35.765Z,HL-WS-10,jonas.weber,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T11:10:50.066Z,HL-WS-02,ben.okafor,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T11:10:57.247Z,HL-WS-09,iris.tan,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T11:11:13.334Z,HL-WS-11,kira.holt,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T11:12:39.899Z,HL-WS-10,jonas.weber,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T11:13:54.635Z,HL-WS-01,ada.quill,explorer.exe,teams.exe,teams.exe
+2026-11-17T11:13:59.356Z,HL-WS-09,iris.tan,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T11:14:14.054Z,HL-WS-11,kira.holt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T11:14:15.645Z,HL-WS-11,kira.holt,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T11:14:46.096Z,HL-WS-05,elin.strand,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T11:15:09.833Z,HL-WS-05,elin.strand,explorer.exe,teams.exe,teams.exe
+2026-11-17T11:15:22.967Z,HL-WS-11,kira.holt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T11:15:59.805Z,HL-WS-05,elin.strand,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T11:16:36.111Z,HL-WS-12,liam.doyle,explorer.exe,teams.exe,teams.exe
+2026-11-17T11:17:09.036Z,HL-WS-01,ada.quill,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T11:17:11.356Z,HL-WS-01,ada.quill,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T11:17:34.650Z,HL-WS-04,dev.anand,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T11:17:57.410Z,HL-WS-06,farid.nasser,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T11:19:55.910Z,HL-WS-08,hugo.brandt,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T11:20:05.080Z,HL-WS-11,kira.holt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T11:21:17.454Z,HL-WS-12,liam.doyle,explorer.exe,teams.exe,teams.exe
+2026-11-17T11:21:20.807Z,HL-WS-01,ada.quill,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T11:21:24.815Z,HL-WS-10,jonas.weber,explorer.exe,teams.exe,teams.exe
+2026-11-17T11:21:58.867Z,HL-WS-03,cleo.marsh,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T11:22:45.836Z,HL-WS-06,farid.nasser,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T11:22:46.794Z,HL-WS-07,gwen.lloyd,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T11:22:53.932Z,HL-WS-03,cleo.marsh,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T11:23:09.571Z,HL-WS-10,jonas.weber,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T11:23:15.140Z,HL-WS-11,kira.holt,explorer.exe,teams.exe,teams.exe
+2026-11-17T11:23:17.692Z,HL-WS-08,hugo.brandt,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T11:23:21.004Z,HL-WS-05,elin.strand,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T11:23:35.117Z,HL-WS-01,ada.quill,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T11:24:08.954Z,HL-WS-01,ada.quill,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T11:24:10.077Z,HL-WS-10,jonas.weber,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T11:24:36.088Z,HL-WS-03,cleo.marsh,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T11:26:24.231Z,HL-WS-04,dev.anand,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T11:27:07.060Z,HL-WS-08,hugo.brandt,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T11:27:43.322Z,HL-WS-11,kira.holt,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T11:29:15.155Z,HL-WS-01,ada.quill,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T11:29:31.730Z,HL-WS-08,hugo.brandt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T11:29:54.416Z,HL-WS-01,ada.quill,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T11:30:12.904Z,HL-WS-11,kira.holt,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T11:30:30.995Z,HL-WS-06,farid.nasser,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T11:30:42.164Z,HL-WS-04,dev.anand,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T11:31:19.498Z,HL-WS-07,gwen.lloyd,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T11:31:21.287Z,HL-WS-03,cleo.marsh,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T11:31:49.833Z,HL-WS-12,liam.doyle,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T11:33:12.494Z,HL-WS-07,gwen.lloyd,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T11:33:13.662Z,HL-WS-06,farid.nasser,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T11:33:31.800Z,HL-WS-10,jonas.weber,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T11:34:04.701Z,HL-WS-10,jonas.weber,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T11:34:06.988Z,HL-WS-03,cleo.marsh,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T11:34:09.543Z,HL-WS-09,iris.tan,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T11:35:43.893Z,HL-WS-07,gwen.lloyd,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T11:35:47.550Z,HL-WS-03,cleo.marsh,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T11:36:21.545Z,HL-WS-12,liam.doyle,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T11:36:41.570Z,HL-WS-06,farid.nasser,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T11:36:47.945Z,HL-WS-10,jonas.weber,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T11:37:10.931Z,HL-WS-02,ben.okafor,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T11:37:23.283Z,HL-WS-01,ada.quill,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T11:37:43.360Z,HL-WS-03,cleo.marsh,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T11:37:59.017Z,HL-WS-11,kira.holt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T11:38:07.584Z,HL-WS-05,elin.strand,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T11:38:13.962Z,HL-WS-07,gwen.lloyd,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T11:38:57.145Z,HL-WS-08,hugo.brandt,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T11:39:02.555Z,HL-WS-06,farid.nasser,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T11:39:28.789Z,HL-WS-09,iris.tan,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T11:41:01.528Z,HL-WS-08,hugo.brandt,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T11:41:07.690Z,HL-WS-03,cleo.marsh,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T11:42:05.061Z,HL-WS-01,ada.quill,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T11:42:05.999Z,HL-WS-04,dev.anand,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T11:42:08.121Z,HL-WS-07,gwen.lloyd,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T11:42:53.425Z,HL-WS-10,jonas.weber,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T11:43:36.157Z,HL-WS-09,iris.tan,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T11:44:56.924Z,HL-WS-11,kira.holt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T11:45:07.488Z,HL-WS-07,gwen.lloyd,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T11:45:26.620Z,HL-WS-10,jonas.weber,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T11:46:13.248Z,HL-WS-11,kira.holt,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T11:46:41.706Z,HL-WS-08,hugo.brandt,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T11:47:12.672Z,HL-WS-08,hugo.brandt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T11:47:30.150Z,HL-WS-10,jonas.weber,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T11:47:33.282Z,HL-WS-09,iris.tan,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T11:48:18.997Z,HL-WS-01,ada.quill,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T11:48:29.336Z,HL-WS-10,jonas.weber,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T11:49:17.979Z,HL-WS-05,elin.strand,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T11:49:28.959Z,HL-WS-12,liam.doyle,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T11:49:45.074Z,HL-WS-05,elin.strand,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T11:50:04.964Z,HL-WS-05,elin.strand,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T11:50:22.412Z,HL-WS-11,kira.holt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T11:50:37.224Z,HL-WS-08,hugo.brandt,explorer.exe,teams.exe,teams.exe
+2026-11-17T11:50:54.973Z,HL-WS-12,liam.doyle,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T11:50:55.388Z,HL-WS-12,liam.doyle,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T11:51:51.726Z,HL-WS-08,hugo.brandt,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T11:52:27.219Z,HL-WS-02,ben.okafor,explorer.exe,teams.exe,teams.exe
+2026-11-17T11:52:55.286Z,HL-WS-06,farid.nasser,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T11:53:09.146Z,HL-WS-12,liam.doyle,explorer.exe,teams.exe,teams.exe
+2026-11-17T11:53:11.844Z,HL-WS-06,farid.nasser,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T11:53:23.662Z,HL-WS-04,dev.anand,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T11:54:40.601Z,HL-WS-06,farid.nasser,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T11:54:41.020Z,HL-WS-09,iris.tan,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T11:54:56.709Z,HL-WS-11,kira.holt,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T11:55:14.568Z,HL-WS-10,jonas.weber,explorer.exe,teams.exe,teams.exe
+2026-11-17T11:55:29.872Z,HL-WS-03,cleo.marsh,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T11:56:46.265Z,HL-WS-10,jonas.weber,explorer.exe,teams.exe,teams.exe
+2026-11-17T11:57:31.395Z,HL-WS-04,dev.anand,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T11:58:03.322Z,HL-WS-12,liam.doyle,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T11:58:37.327Z,HL-WS-07,gwen.lloyd,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T11:58:45.073Z,HL-WS-01,ada.quill,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T11:58:55.575Z,HL-WS-12,liam.doyle,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T12:00:37.706Z,HL-WS-09,iris.tan,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T12:00:47.194Z,HL-WS-02,ben.okafor,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T12:01:02.357Z,HL-WS-07,gwen.lloyd,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T12:01:25.883Z,HL-WS-12,liam.doyle,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T12:01:52.630Z,HL-WS-08,hugo.brandt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T12:03:00.076Z,HL-WS-08,hugo.brandt,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T12:03:24.777Z,HL-WS-08,hugo.brandt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T12:03:39.424Z,HL-WS-01,ada.quill,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T12:04:11.372Z,HL-WS-07,gwen.lloyd,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T12:04:22.678Z,HL-WS-06,farid.nasser,explorer.exe,teams.exe,teams.exe
+2026-11-17T12:04:27.025Z,HL-WS-12,liam.doyle,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T12:04:45.043Z,HL-WS-06,farid.nasser,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T12:05:24.782Z,HL-WS-12,liam.doyle,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T12:07:34.120Z,HL-WS-12,liam.doyle,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T12:08:10.360Z,HL-WS-09,iris.tan,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T12:08:15.816Z,HL-WS-01,ada.quill,explorer.exe,teams.exe,teams.exe
+2026-11-17T12:08:45.969Z,HL-WS-11,kira.holt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T12:08:52.259Z,HL-WS-12,liam.doyle,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T12:08:59.939Z,HL-WS-04,dev.anand,explorer.exe,teams.exe,teams.exe
+2026-11-17T12:10:24.176Z,HL-WS-06,farid.nasser,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T12:11:03.588Z,HL-WS-11,kira.holt,explorer.exe,teams.exe,teams.exe
+2026-11-17T12:11:26.009Z,HL-WS-02,ben.okafor,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T12:11:26.944Z,HL-WS-02,ben.okafor,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T12:11:26.968Z,HL-WS-04,dev.anand,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T12:11:31.875Z,HL-WS-03,cleo.marsh,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T12:11:44.824Z,HL-WS-02,ben.okafor,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T12:12:47.196Z,HL-WS-01,ada.quill,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T12:13:21.506Z,HL-WS-09,iris.tan,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T12:13:29.860Z,HL-WS-04,dev.anand,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T12:13:40.524Z,HL-WS-04,dev.anand,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T12:13:41.416Z,HL-WS-04,dev.anand,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T12:13:44.289Z,HL-WS-02,ben.okafor,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T12:14:27.926Z,HL-WS-06,farid.nasser,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T12:14:42.962Z,HL-WS-08,hugo.brandt,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T12:14:44.739Z,HL-WS-06,farid.nasser,explorer.exe,teams.exe,teams.exe
+2026-11-17T12:15:13.920Z,HL-WS-02,ben.okafor,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T12:15:15.639Z,HL-WS-01,ada.quill,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T12:16:51.531Z,HL-WS-01,ada.quill,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T12:17:22.415Z,HL-WS-04,dev.anand,explorer.exe,teams.exe,teams.exe
+2026-11-17T12:17:42.393Z,HL-WS-04,dev.anand,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T12:17:51.875Z,HL-WS-04,dev.anand,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T12:17:55.021Z,HL-WS-10,jonas.weber,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T12:18:21.352Z,HL-WS-10,jonas.weber,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T12:19:03.687Z,HL-WS-11,kira.holt,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T12:19:28.231Z,HL-WS-02,ben.okafor,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T12:19:35.025Z,HL-WS-12,liam.doyle,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T12:20:29.635Z,HL-WS-08,hugo.brandt,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T12:21:18.101Z,HL-WS-02,ben.okafor,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T12:22:35.589Z,HL-WS-03,cleo.marsh,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T12:22:53.212Z,HL-WS-06,farid.nasser,explorer.exe,teams.exe,teams.exe
+2026-11-17T12:23:35.240Z,HL-WS-08,hugo.brandt,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T12:24:29.269Z,HL-WS-09,iris.tan,explorer.exe,teams.exe,teams.exe
+2026-11-17T12:24:47.582Z,HL-WS-03,cleo.marsh,explorer.exe,teams.exe,teams.exe
+2026-11-17T12:25:02.189Z,HL-WS-04,dev.anand,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T12:25:42.397Z,HL-WS-01,ada.quill,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T12:26:43.106Z,HL-WS-09,iris.tan,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T12:28:11.276Z,HL-WS-12,liam.doyle,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T12:28:19.151Z,HL-WS-06,farid.nasser,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T12:28:58.946Z,HL-WS-10,jonas.weber,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T12:29:35.665Z,HL-WS-11,kira.holt,explorer.exe,teams.exe,teams.exe
+2026-11-17T12:30:03.353Z,HL-WS-04,dev.anand,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T12:30:24.847Z,HL-WS-11,kira.holt,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T12:30:27.252Z,HL-WS-09,iris.tan,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T12:30:34.142Z,HL-WS-06,farid.nasser,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T12:30:46.155Z,HL-WS-10,jonas.weber,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T12:31:25.247Z,HL-WS-12,liam.doyle,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T12:32:01.780Z,HL-WS-05,elin.strand,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T12:32:11.601Z,HL-WS-01,ada.quill,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T12:33:02.550Z,HL-WS-02,ben.okafor,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T12:33:29.400Z,HL-WS-11,kira.holt,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T12:34:41.701Z,HL-WS-12,liam.doyle,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T12:34:49.697Z,HL-WS-12,liam.doyle,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T12:38:05.940Z,HL-WS-02,ben.okafor,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T12:39:21.750Z,HL-WS-03,cleo.marsh,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T12:39:46.386Z,HL-WS-11,kira.holt,explorer.exe,teams.exe,teams.exe
+2026-11-17T12:40:16.013Z,HL-WS-08,hugo.brandt,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T12:41:00.351Z,HL-WS-08,hugo.brandt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T12:41:54.062Z,HL-WS-04,dev.anand,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T12:41:54.665Z,HL-WS-05,elin.strand,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T12:42:24.105Z,HL-WS-01,ada.quill,explorer.exe,teams.exe,teams.exe
+2026-11-17T12:42:51.985Z,HL-WS-06,farid.nasser,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T12:43:25.395Z,HL-WS-03,cleo.marsh,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T12:43:28.451Z,HL-WS-05,elin.strand,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T12:44:01.126Z,HL-WS-09,iris.tan,explorer.exe,teams.exe,teams.exe
+2026-11-17T12:44:16.185Z,HL-WS-03,cleo.marsh,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T12:44:27.646Z,HL-WS-11,kira.holt,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T12:45:23.202Z,HL-WS-03,cleo.marsh,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T12:46:16.065Z,HL-WS-05,elin.strand,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T12:46:20.417Z,HL-WS-05,elin.strand,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T12:46:27.141Z,HL-WS-08,hugo.brandt,explorer.exe,teams.exe,teams.exe
+2026-11-17T12:46:53.004Z,HL-WS-10,jonas.weber,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T12:47:09.200Z,HL-WS-04,dev.anand,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T12:48:10.799Z,HL-WS-09,iris.tan,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T12:48:14.794Z,HL-WS-06,farid.nasser,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T12:48:16.127Z,HL-WS-07,gwen.lloyd,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T12:48:45.484Z,HL-WS-07,gwen.lloyd,explorer.exe,teams.exe,teams.exe
+2026-11-17T12:49:59.130Z,HL-WS-07,gwen.lloyd,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T12:50:36.056Z,HL-WS-10,jonas.weber,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T12:50:45.106Z,HL-WS-06,farid.nasser,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T12:51:17.699Z,HL-WS-01,ada.quill,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T12:51:42.949Z,HL-WS-07,gwen.lloyd,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T12:51:59.273Z,HL-WS-06,farid.nasser,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T12:52:04.004Z,HL-WS-07,gwen.lloyd,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T12:53:06.892Z,HL-WS-09,iris.tan,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T12:53:45.333Z,HL-WS-02,ben.okafor,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T12:54:07.037Z,HL-WS-01,ada.quill,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T12:54:13.272Z,HL-WS-08,hugo.brandt,explorer.exe,teams.exe,teams.exe
+2026-11-17T12:54:39.537Z,HL-WS-02,ben.okafor,explorer.exe,teams.exe,teams.exe
+2026-11-17T12:55:18.785Z,HL-WS-03,cleo.marsh,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T12:55:39.289Z,HL-WS-07,gwen.lloyd,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T12:56:16.843Z,HL-WS-10,jonas.weber,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T12:57:06.926Z,HL-WS-09,iris.tan,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T12:57:26.503Z,HL-WS-11,kira.holt,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T12:57:26.970Z,HL-WS-02,ben.okafor,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T12:58:01.436Z,HL-WS-02,ben.okafor,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T12:58:54.442Z,HL-WS-11,kira.holt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T12:59:30.822Z,HL-WS-01,ada.quill,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T13:00:46.161Z,HL-WS-06,farid.nasser,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T13:00:49.315Z,HL-WS-12,liam.doyle,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T13:00:55.413Z,HL-WS-08,hugo.brandt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T13:00:59.882Z,HL-WS-08,hugo.brandt,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T13:01:37.644Z,HL-WS-05,elin.strand,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T13:02:51.354Z,HL-WS-06,farid.nasser,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T13:03:32.873Z,HL-WS-03,cleo.marsh,explorer.exe,teams.exe,teams.exe
+2026-11-17T13:03:55.948Z,HL-WS-09,iris.tan,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T13:05:13.679Z,HL-WS-06,farid.nasser,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T13:05:14.243Z,HL-WS-09,iris.tan,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T13:07:10.876Z,HL-WS-06,farid.nasser,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T13:07:19.379Z,HL-WS-05,elin.strand,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T13:07:25.425Z,HL-WS-01,ada.quill,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T13:08:15.635Z,HL-WS-12,liam.doyle,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T13:08:58.541Z,HL-WS-10,jonas.weber,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T13:09:07.410Z,HL-WS-06,farid.nasser,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T13:09:24.393Z,HL-WS-02,ben.okafor,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T13:09:29.115Z,HL-WS-09,iris.tan,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T13:09:45.021Z,HL-WS-10,jonas.weber,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T13:10:12.858Z,HL-WS-05,elin.strand,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T13:10:39.676Z,HL-WS-02,ben.okafor,explorer.exe,teams.exe,teams.exe
+2026-11-17T13:11:09.410Z,HL-WS-05,elin.strand,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T13:11:43.729Z,HL-WS-02,ben.okafor,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T13:12:17.076Z,HL-WS-10,jonas.weber,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T13:13:50.825Z,HL-WS-12,liam.doyle,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T13:15:29.515Z,HL-WS-02,ben.okafor,explorer.exe,teams.exe,teams.exe
+2026-11-17T13:15:42.944Z,HL-WS-12,liam.doyle,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T13:16:23.991Z,HL-WS-01,ada.quill,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T13:16:57.532Z,HL-WS-11,kira.holt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T13:17:01.642Z,HL-WS-12,liam.doyle,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T13:17:05.311Z,HL-WS-04,dev.anand,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T13:17:07.153Z,HL-WS-03,cleo.marsh,explorer.exe,teams.exe,teams.exe
+2026-11-17T13:17:20.543Z,HL-WS-07,gwen.lloyd,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T13:17:45.160Z,HL-WS-07,gwen.lloyd,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T13:17:47.210Z,HL-WS-12,liam.doyle,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T13:17:52.168Z,HL-WS-07,gwen.lloyd,explorer.exe,teams.exe,teams.exe
+2026-11-17T13:18:45.866Z,HL-WS-10,jonas.weber,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T13:18:56.275Z,HL-WS-09,iris.tan,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T13:19:49.261Z,HL-WS-06,farid.nasser,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T13:20:14.847Z,HL-WS-10,jonas.weber,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T13:20:20.209Z,HL-WS-07,gwen.lloyd,explorer.exe,teams.exe,teams.exe
+2026-11-17T13:20:31.622Z,HL-WS-03,cleo.marsh,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T13:20:46.217Z,HL-WS-04,dev.anand,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T13:21:12.145Z,HL-WS-06,farid.nasser,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T13:21:24.832Z,HL-WS-02,ben.okafor,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T13:21:36.893Z,HL-WS-01,ada.quill,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T13:23:10.263Z,HL-WS-12,liam.doyle,explorer.exe,teams.exe,teams.exe
+2026-11-17T13:24:33.610Z,HL-WS-05,elin.strand,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T13:24:52.931Z,HL-WS-12,liam.doyle,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T13:25:14.712Z,HL-WS-10,jonas.weber,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T13:26:08.831Z,HL-WS-06,farid.nasser,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T13:26:17.280Z,HL-WS-07,gwen.lloyd,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T13:27:01.473Z,HL-WS-07,gwen.lloyd,explorer.exe,teams.exe,teams.exe
+2026-11-17T13:27:08.920Z,HL-WS-06,farid.nasser,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T13:27:43.594Z,HL-WS-05,elin.strand,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T13:29:03.466Z,HL-WS-11,kira.holt,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T13:29:05.614Z,HL-WS-09,iris.tan,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T13:29:20.299Z,HL-WS-09,iris.tan,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T13:30:35.628Z,HL-WS-07,gwen.lloyd,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T13:31:08.025Z,HL-WS-10,jonas.weber,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T13:31:54.177Z,HL-WS-02,ben.okafor,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T13:32:27.523Z,HL-WS-07,gwen.lloyd,explorer.exe,teams.exe,teams.exe
+2026-11-17T13:34:09.384Z,HL-WS-10,jonas.weber,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T13:34:22.354Z,HL-WS-04,dev.anand,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T13:34:36.909Z,HL-WS-03,cleo.marsh,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T13:35:49.892Z,HL-WS-11,kira.holt,explorer.exe,teams.exe,teams.exe
+2026-11-17T13:36:35.302Z,HL-WS-04,dev.anand,explorer.exe,teams.exe,teams.exe
+2026-11-17T13:36:35.920Z,HL-WS-08,hugo.brandt,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T13:37:02.257Z,HL-WS-07,gwen.lloyd,explorer.exe,teams.exe,teams.exe
+2026-11-17T13:37:06.772Z,HL-WS-01,ada.quill,explorer.exe,teams.exe,teams.exe
+2026-11-17T13:38:49.672Z,HL-WS-03,cleo.marsh,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T13:39:13.639Z,HL-WS-09,iris.tan,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T13:39:51.889Z,HL-WS-11,kira.holt,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T13:39:59.486Z,HL-WS-07,gwen.lloyd,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T13:40:39.513Z,HL-WS-09,iris.tan,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T13:40:45.243Z,HL-WS-09,iris.tan,explorer.exe,teams.exe,teams.exe
+2026-11-17T13:40:58.322Z,HL-WS-02,ben.okafor,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T13:41:40.303Z,HL-WS-03,cleo.marsh,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T13:41:46.561Z,HL-WS-12,liam.doyle,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T13:42:20.973Z,HL-WS-07,gwen.lloyd,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T13:42:23.004Z,HL-WS-05,elin.strand,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T13:42:30.152Z,HL-WS-06,farid.nasser,explorer.exe,teams.exe,teams.exe
+2026-11-17T13:42:39.166Z,HL-WS-03,cleo.marsh,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T13:43:24.422Z,HL-WS-10,jonas.weber,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T13:43:25.079Z,HL-WS-10,jonas.weber,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T13:43:39.152Z,HL-WS-04,dev.anand,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T13:43:47.774Z,HL-WS-06,farid.nasser,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T13:44:23.785Z,HL-WS-01,ada.quill,explorer.exe,teams.exe,teams.exe
+2026-11-17T13:45:39.797Z,HL-WS-12,liam.doyle,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T13:46:06.724Z,HL-WS-04,dev.anand,explorer.exe,teams.exe,teams.exe
+2026-11-17T13:46:21.986Z,HL-WS-07,gwen.lloyd,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T13:46:58.583Z,HL-WS-06,farid.nasser,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T13:47:05.017Z,HL-WS-04,dev.anand,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T13:47:22.267Z,HL-WS-03,cleo.marsh,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T13:47:48.687Z,HL-WS-12,liam.doyle,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T13:47:55.475Z,HL-WS-10,jonas.weber,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T13:48:07.649Z,HL-WS-10,jonas.weber,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T13:48:16.381Z,HL-WS-03,cleo.marsh,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T13:48:49.135Z,HL-WS-06,farid.nasser,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T13:48:50.692Z,HL-WS-04,dev.anand,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T13:48:56.705Z,HL-WS-04,dev.anand,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T13:49:34.365Z,HL-WS-10,jonas.weber,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T13:51:41.843Z,HL-WS-01,ada.quill,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T13:52:21.164Z,HL-WS-07,gwen.lloyd,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T13:52:56.442Z,HL-WS-08,hugo.brandt,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T13:52:56.699Z,HL-WS-09,iris.tan,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T13:53:03.202Z,HL-WS-11,kira.holt,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T13:56:35.539Z,HL-WS-01,ada.quill,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T13:56:41.430Z,HL-WS-06,farid.nasser,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T13:57:03.305Z,HL-WS-02,ben.okafor,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T13:57:08.690Z,HL-WS-02,ben.okafor,explorer.exe,teams.exe,teams.exe
+2026-11-17T13:57:28.534Z,HL-WS-08,hugo.brandt,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T13:57:51.945Z,HL-WS-02,ben.okafor,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T13:58:05.773Z,HL-WS-02,ben.okafor,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T13:58:07.393Z,HL-WS-05,elin.strand,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T13:59:04.568Z,HL-WS-01,ada.quill,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T13:59:29.472Z,HL-WS-02,ben.okafor,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T13:59:39.150Z,HL-WS-12,liam.doyle,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T14:00:26.175Z,HL-WS-11,kira.holt,explorer.exe,teams.exe,teams.exe
+2026-11-17T14:00:29.087Z,HL-WS-02,ben.okafor,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T14:00:46.109Z,HL-WS-02,ben.okafor,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T14:00:55.908Z,HL-WS-05,elin.strand,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T14:01:18.325Z,HL-WS-08,hugo.brandt,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T14:01:21.291Z,HL-WS-06,farid.nasser,explorer.exe,teams.exe,teams.exe
+2026-11-17T14:01:37.250Z,HL-WS-07,gwen.lloyd,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T14:02:13.470Z,HL-WS-11,kira.holt,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T14:02:17.170Z,HL-WS-12,liam.doyle,explorer.exe,teams.exe,teams.exe
+2026-11-17T14:03:40.177Z,HL-WS-11,kira.holt,explorer.exe,teams.exe,teams.exe
+2026-11-17T14:03:45.994Z,HL-WS-11,kira.holt,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T14:05:19.156Z,HL-WS-02,ben.okafor,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T14:05:24.559Z,HL-WS-11,kira.holt,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T14:05:30.575Z,HL-WS-06,farid.nasser,explorer.exe,teams.exe,teams.exe
+2026-11-17T14:06:32.738Z,HL-WS-08,hugo.brandt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T14:07:12.100Z,HL-WS-02,ben.okafor,explorer.exe,teams.exe,teams.exe
+2026-11-17T14:08:31.215Z,HL-WS-07,gwen.lloyd,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T14:08:45.978Z,HL-WS-10,jonas.weber,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T14:08:49.172Z,HL-WS-01,ada.quill,explorer.exe,teams.exe,teams.exe
+2026-11-17T14:08:54.665Z,HL-WS-11,kira.holt,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T14:09:06.679Z,HL-WS-12,liam.doyle,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T14:09:27.778Z,HL-WS-03,cleo.marsh,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T14:09:55.611Z,HL-WS-03,cleo.marsh,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T14:10:54.155Z,HL-WS-02,ben.okafor,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T14:11:15.814Z,HL-WS-03,cleo.marsh,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T14:11:30.692Z,HL-WS-12,liam.doyle,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T14:12:02.260Z,HL-WS-08,hugo.brandt,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T14:12:47.816Z,HL-WS-05,elin.strand,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T14:13:05.760Z,HL-WS-03,cleo.marsh,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T14:13:11.765Z,HL-WS-02,ben.okafor,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T14:13:21.953Z,HL-WS-09,iris.tan,explorer.exe,teams.exe,teams.exe
+2026-11-17T14:13:35.544Z,HL-WS-05,elin.strand,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T14:14:48.623Z,HL-WS-07,gwen.lloyd,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T14:15:29.120Z,HL-WS-05,elin.strand,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T14:16:02.255Z,HL-WS-09,iris.tan,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T14:16:16.449Z,HL-WS-04,dev.anand,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T14:16:20.717Z,HL-WS-09,iris.tan,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T14:16:26.544Z,HL-WS-08,hugo.brandt,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T14:16:36.473Z,HL-WS-10,jonas.weber,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T14:16:57.456Z,HL-WS-10,jonas.weber,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T14:17:19.232Z,HL-WS-07,gwen.lloyd,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T14:18:33.391Z,HL-WS-05,elin.strand,explorer.exe,teams.exe,teams.exe
+2026-11-17T14:19:56.536Z,HL-WS-11,kira.holt,explorer.exe,teams.exe,teams.exe
+2026-11-17T14:20:21.749Z,HL-WS-03,cleo.marsh,explorer.exe,teams.exe,teams.exe
+2026-11-17T14:20:27.379Z,HL-WS-07,gwen.lloyd,explorer.exe,teams.exe,teams.exe
+2026-11-17T14:20:46.073Z,HL-WS-01,ada.quill,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T14:23:30.299Z,HL-WS-02,ben.okafor,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T14:24:02.931Z,HL-WS-09,iris.tan,explorer.exe,teams.exe,teams.exe
+2026-11-17T14:24:07.777Z,HL-WS-07,gwen.lloyd,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T14:26:02.407Z,HL-WS-04,dev.anand,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T14:26:03.811Z,HL-WS-10,jonas.weber,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T14:26:13.777Z,HL-WS-06,farid.nasser,explorer.exe,teams.exe,teams.exe
+2026-11-17T14:27:04.441Z,HL-WS-08,hugo.brandt,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T14:27:13.817Z,HL-WS-09,iris.tan,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T14:27:16.820Z,HL-WS-03,cleo.marsh,explorer.exe,teams.exe,teams.exe
+2026-11-17T14:27:32.930Z,HL-WS-08,hugo.brandt,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T14:27:54.518Z,HL-WS-08,hugo.brandt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T14:28:24.973Z,HL-WS-02,ben.okafor,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T14:29:02.607Z,HL-WS-12,liam.doyle,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T14:29:07.184Z,HL-WS-06,farid.nasser,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T14:29:51.449Z,HL-WS-07,gwen.lloyd,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T14:29:57.359Z,HL-WS-06,farid.nasser,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T14:30:10.653Z,HL-WS-01,ada.quill,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T14:30:29.025Z,HL-WS-09,iris.tan,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T14:31:15.473Z,HL-WS-04,dev.anand,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T14:32:52.706Z,HL-WS-04,dev.anand,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T14:33:17.782Z,HL-WS-10,jonas.weber,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T14:33:22.135Z,HL-WS-08,hugo.brandt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T14:33:43.496Z,HL-WS-03,cleo.marsh,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T14:33:56.729Z,HL-WS-06,farid.nasser,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T14:35:03.543Z,HL-WS-06,farid.nasser,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T14:35:28.273Z,HL-WS-10,jonas.weber,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T14:36:15.471Z,HL-WS-10,jonas.weber,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T14:36:48.452Z,HL-WS-08,hugo.brandt,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T14:37:59.088Z,HL-WS-02,ben.okafor,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T14:39:27.392Z,HL-WS-03,cleo.marsh,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T14:44:07.446Z,HL-WS-10,jonas.weber,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T14:44:12.836Z,HL-WS-05,elin.strand,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T14:44:36.591Z,HL-WS-09,iris.tan,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T14:44:45.633Z,HL-WS-06,farid.nasser,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T14:45:49.996Z,HL-WS-07,gwen.lloyd,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T14:46:21.517Z,HL-WS-09,iris.tan,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T14:46:34.197Z,HL-WS-09,iris.tan,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T14:46:52.187Z,HL-WS-11,kira.holt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T14:47:03.033Z,HL-WS-12,liam.doyle,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T14:47:09.391Z,HL-WS-11,kira.holt,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T14:47:13.039Z,HL-WS-03,cleo.marsh,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T14:49:06.147Z,HL-WS-02,ben.okafor,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T14:50:33.688Z,HL-WS-05,elin.strand,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T14:50:45.113Z,HL-WS-05,elin.strand,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T14:50:55.161Z,HL-WS-08,hugo.brandt,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T14:51:19.411Z,HL-WS-09,iris.tan,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T14:51:47.074Z,HL-WS-09,iris.tan,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T14:51:47.682Z,HL-WS-04,dev.anand,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T14:52:51.220Z,HL-WS-12,liam.doyle,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T14:52:55.424Z,HL-WS-10,jonas.weber,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T14:53:26.353Z,HL-WS-08,hugo.brandt,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T14:53:29.315Z,HL-WS-07,gwen.lloyd,explorer.exe,teams.exe,teams.exe
+2026-11-17T14:54:46.590Z,HL-WS-09,iris.tan,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T14:58:07.999Z,HL-WS-10,jonas.weber,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T14:58:15.671Z,HL-WS-09,iris.tan,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T14:59:27.713Z,HL-WS-03,cleo.marsh,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T14:59:55.705Z,HL-WS-05,elin.strand,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T15:01:17.590Z,HL-WS-10,jonas.weber,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T15:01:18.398Z,HL-WS-04,dev.anand,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T15:01:18.404Z,HL-WS-08,hugo.brandt,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T15:01:31.170Z,HL-WS-11,kira.holt,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T15:01:34.982Z,HL-WS-08,hugo.brandt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T15:03:16.972Z,HL-WS-08,hugo.brandt,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T15:03:22.983Z,HL-WS-05,elin.strand,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T15:04:02.235Z,HL-WS-10,jonas.weber,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T15:04:30.865Z,HL-WS-08,hugo.brandt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T15:06:29.729Z,HL-WS-02,ben.okafor,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T15:08:31.678Z,HL-WS-07,gwen.lloyd,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T15:09:21.851Z,HL-WS-07,gwen.lloyd,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T15:10:21.500Z,HL-WS-05,elin.strand,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T15:12:16.897Z,HL-WS-06,farid.nasser,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T15:12:30.291Z,HL-WS-08,hugo.brandt,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T15:12:57.170Z,HL-WS-12,liam.doyle,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T15:15:20.636Z,HL-WS-01,ada.quill,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T15:17:16.318Z,HL-WS-12,liam.doyle,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T15:17:17.115Z,HL-WS-02,ben.okafor,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T15:17:23.834Z,HL-WS-12,liam.doyle,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T15:19:09.263Z,HL-WS-03,cleo.marsh,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T15:20:00.338Z,HL-WS-05,elin.strand,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T15:20:34.898Z,HL-WS-01,ada.quill,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T15:21:19.917Z,HL-WS-07,gwen.lloyd,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T15:22:50.088Z,HL-WS-11,kira.holt,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T15:22:58.738Z,HL-WS-07,gwen.lloyd,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T15:24:02.948Z,HL-WS-12,liam.doyle,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T15:24:10.722Z,HL-WS-10,jonas.weber,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T15:24:18.237Z,HL-WS-02,ben.okafor,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T15:24:29.089Z,HL-WS-02,ben.okafor,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T15:27:12.324Z,HL-WS-04,dev.anand,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T15:27:56.478Z,HL-WS-08,hugo.brandt,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T15:28:51.600Z,HL-WS-10,jonas.weber,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T15:29:05.987Z,HL-WS-08,hugo.brandt,explorer.exe,teams.exe,teams.exe
+2026-11-17T15:29:25.420Z,HL-WS-01,ada.quill,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T15:31:38.873Z,HL-WS-09,iris.tan,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T15:32:01.611Z,HL-WS-04,dev.anand,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T15:32:14.056Z,HL-WS-12,liam.doyle,explorer.exe,teams.exe,teams.exe
+2026-11-17T15:32:37.777Z,HL-WS-09,iris.tan,explorer.exe,teams.exe,teams.exe
+2026-11-17T15:33:08.276Z,HL-WS-04,dev.anand,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T15:35:08.197Z,HL-WS-12,liam.doyle,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T15:36:07.247Z,HL-WS-11,kira.holt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T15:38:40.817Z,HL-WS-06,farid.nasser,explorer.exe,teams.exe,teams.exe
+2026-11-17T15:39:56.739Z,HL-WS-11,kira.holt,explorer.exe,teams.exe,teams.exe
+2026-11-17T15:41:05.348Z,HL-WS-05,elin.strand,explorer.exe,teams.exe,teams.exe
+2026-11-17T15:41:11.242Z,HL-WS-06,farid.nasser,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T15:41:17.151Z,HL-WS-05,elin.strand,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T15:42:22.387Z,HL-WS-05,elin.strand,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T15:42:46.590Z,HL-WS-08,hugo.brandt,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T15:43:34.258Z,HL-WS-05,elin.strand,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T15:45:53.897Z,HL-WS-06,farid.nasser,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T15:48:54.266Z,HL-WS-01,ada.quill,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T15:48:55.612Z,HL-WS-01,ada.quill,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T15:49:48.217Z,HL-WS-05,elin.strand,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T15:50:07.542Z,HL-WS-05,elin.strand,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T15:50:17.465Z,HL-WS-08,hugo.brandt,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T15:52:02.742Z,HL-WS-05,elin.strand,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T15:53:30.100Z,HL-WS-11,kira.holt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T15:53:34.658Z,HL-WS-11,kira.holt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T15:55:25.958Z,HL-WS-09,iris.tan,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T15:55:27.696Z,HL-WS-11,kira.holt,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T15:55:50.815Z,HL-WS-11,kira.holt,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T15:56:27.480Z,HL-WS-09,iris.tan,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T15:59:35.056Z,HL-WS-04,dev.anand,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T16:00:54.912Z,HL-WS-11,kira.holt,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T16:02:14.304Z,HL-WS-06,farid.nasser,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T16:02:35.122Z,HL-WS-05,elin.strand,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T16:03:52.636Z,HL-WS-12,liam.doyle,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T16:04:26.695Z,HL-WS-07,gwen.lloyd,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T16:05:14.801Z,HL-WS-02,ben.okafor,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T16:06:43.635Z,HL-WS-11,kira.holt,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T16:07:13.206Z,HL-WS-10,jonas.weber,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T16:07:30.408Z,HL-WS-11,kira.holt,explorer.exe,teams.exe,teams.exe
+2026-11-17T16:07:46.692Z,HL-WS-05,elin.strand,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T16:08:55.301Z,HL-WS-04,dev.anand,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T16:11:06.823Z,HL-WS-08,hugo.brandt,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T16:17:23.314Z,HL-WS-05,elin.strand,explorer.exe,teams.exe,teams.exe
+2026-11-17T16:18:08.512Z,HL-WS-10,jonas.weber,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T16:18:13.237Z,HL-WS-08,hugo.brandt,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T16:18:18.385Z,HL-WS-01,ada.quill,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T16:19:43.510Z,HL-WS-08,hugo.brandt,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T16:21:02.959Z,HL-WS-02,ben.okafor,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T16:23:18.774Z,HL-WS-12,liam.doyle,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T16:23:43.683Z,HL-WS-09,iris.tan,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T16:27:06.621Z,HL-WS-01,ada.quill,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T16:27:30.800Z,HL-WS-01,ada.quill,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T16:29:56.918Z,HL-WS-08,hugo.brandt,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T16:31:07.225Z,HL-WS-05,elin.strand,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T16:34:21.240Z,HL-WS-12,liam.doyle,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T16:36:43.957Z,HL-WS-08,hugo.brandt,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T16:37:18.288Z,HL-WS-06,farid.nasser,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T16:42:30.286Z,HL-WS-03,cleo.marsh,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T16:44:10.187Z,HL-WS-04,dev.anand,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T16:45:27.321Z,HL-WS-12,liam.doyle,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T16:50:13.610Z,HL-WS-04,dev.anand,explorer.exe,teams.exe,teams.exe
+2026-11-17T16:50:28.708Z,HL-WS-09,iris.tan,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T16:53:33.265Z,HL-WS-12,liam.doyle,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T16:55:23.862Z,HL-WS-09,iris.tan,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T17:03:56.907Z,HL-WS-10,jonas.weber,explorer.exe,teams.exe,teams.exe
+2026-11-17T17:04:01.425Z,HL-WS-03,cleo.marsh,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T17:05:45.571Z,HL-WS-03,cleo.marsh,explorer.exe,teams.exe,teams.exe
+2026-11-17T17:06:16.017Z,HL-WS-02,ben.okafor,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T17:13:10.635Z,HL-WS-01,ada.quill,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T17:15:12.295Z,HL-WS-03,cleo.marsh,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T17:18:08.967Z,HL-WS-07,gwen.lloyd,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T17:21:16.479Z,HL-WS-03,cleo.marsh,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T17:31:13.663Z,HL-WS-02,ben.okafor,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T17:33:55.398Z,HL-WS-05,elin.strand,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T17:34:43.514Z,HL-WS-12,liam.doyle,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T17:56:25.744Z,HL-WS-06,farid.nasser,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T18:01:36.695Z,HL-WS-12,liam.doyle,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T18:18:50.128Z,HL-WS-02,ben.okafor,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T18:19:48.132Z,HL-WS-02,ben.okafor,explorer.exe,chrome.exe,chrome.exe --profile-directory=Default
+2026-11-17T18:23:29.383Z,HL-WS-06,farid.nasser,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T18:26:02.291Z,HL-WS-09,iris.tan,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T18:34:00.001Z,HL-WS-03,cleo.marsh,svchost.exe,taskhostw.exe,taskhostw.exe
+2026-11-17T18:38:28.511Z,HL-WS-09,iris.tan,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T18:57:34.714Z,HL-WS-10,jonas.weber,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T19:05:48.239Z,HL-WS-10,jonas.weber,explorer.exe,teams.exe,teams.exe
+2026-11-17T19:14:08.496Z,HL-WS-08,hugo.brandt,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T19:30:00.000Z,HL-WS-07,gwen.lloyd,services.exe,svchost.exe,svchost.exe -k netsvcs
+2026-11-17T19:30:00.000Z,HL-WS-06,farid.nasser,explorer.exe,excel.exe,excel.exe /dde
+2026-11-17T19:30:00.000Z,HL-WS-03,cleo.marsh,explorer.exe,outlook.exe,outlook.exe
+2026-11-17T19:30:00.000Z,HL-WS-12,liam.doyle,services.exe,svchost.exe,svchost.exe -k netsvcs

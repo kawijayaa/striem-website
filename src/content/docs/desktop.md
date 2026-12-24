@@ -29,7 +29,7 @@ Striem never changes your log files. It works from an imported copy, which can g
 
 ## Try it on the sample
 
-If you don't have any logs handy, download [striem-sample.zip](/sample/striem-sample.zip) and open `signins.ndjson`, `processes.csv` and `proxy.log` together. They're from a fictional break-in. This finds the address behind it:
+If you don't have any logs handy, download <a href="/sample/signins.ndjson" download>signins.ndjson</a>, <a href="/sample/processes.csv" download>processes.csv</a> and <a href="/sample/proxy.log" download>proxy.log</a> and open them together. They're from a fictional break-in. This finds the address behind it:
 
 ```kusto
 Signins
@@ -37,5 +37,3 @@ Signins
 | summarize Failures = count(), Accounts = dcount(User) by IP = tostring(Client.IP)
 | sort by Failures desc
 ```
-
-`challenge.yaml` is for the server, and it has the answers in it.

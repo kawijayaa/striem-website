@@ -4,7 +4,7 @@ addresses are from the documentation ranges and domains end in .example.
 
     python3 tools/make-sample.py
 """
-import csv, io, json, random, zipfile
+import csv, io, json, random
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -140,9 +140,6 @@ files = {
     "processes.csv": rows.getvalue(),
     "proxy.log": "".join(line + "\n" for _, line in proxy),
 }
-with zipfile.ZipFile(OUT / "striem-sample.zip", "w", zipfile.ZIP_DEFLATED) as z:
-    for name, text in files.items():
-        info = zipfile.ZipInfo(f"striem-sample/{name}", (2026, 11, 18, 0, 0, 0))
-        info.compress_type, info.external_attr = zipfile.ZIP_DEFLATED, 0o644 << 16
-        z.writestr(info, text)
+for name, text in files.items():
+    (OUT / name).write_text(text)
 print({n: t.count("\n") for n, t in files.items()})

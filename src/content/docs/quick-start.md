@@ -11,16 +11,31 @@ You'll need [Docker](https://docs.docker.com/get-started/get-docker/). The sampl
 
 ## Get the sample
 
-Download [striem-sample.zip](/sample/striem-sample.zip) and unzip it. Inside are three logs and a manifest:
+It's three logs and a manifest, all plain text:
 
-- `signins.ndjson`, sign-ins from an identity provider
-- `processes.csv`, programs started on workstations
-- `proxy.log`, web requests as plain text
-- `challenge.yaml`, the manifest that tells Striem how to read them
+- [signins.ndjson](/sample/signins.ndjson), sign-ins from an identity provider
+- [processes.csv](/sample/processes.csv), programs started on workstations
+- [proxy.log](/sample/proxy.log), web requests as plain text
+- [challenge.yaml](/sample/challenge.yaml), the manifest that tells Striem how to read them. It has the answers in it.
+
+This puts all four in a `striem-sample` folder. On Linux or macOS:
+
+```bash
+mkdir -p striem-sample
+curl --output-dir striem-sample \
+  -O "SITE/sample/{challenge.yaml,signins.ndjson,processes.csv,proxy.log}"
+```
+
+In PowerShell on Windows:
+
+```powershell
+curl.exe --create-dirs --output-dir striem-sample `
+  -O "SITE/sample/{challenge.yaml,signins.ndjson,processes.csv,proxy.log}"
+```
 
 ## Start Striem
 
-Run this from the folder you unzipped into. On Linux or macOS:
+Run this from the same place. On Linux or macOS:
 
 ```bash
 docker run --rm -p 127.0.0.1:8080:8080 \

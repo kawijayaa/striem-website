@@ -8,5 +8,5 @@ export const desktopVersion: string | null = "2.2.0";
 
 const file = (name: string) => `${repo}/releases/download/v${desktopVersion}/Striem-${desktopVersion}-${name}`;
 export const downloads = desktopVersion
-  ? [["Linux", file("x86_64.AppImage")], ["Windows", file("x64-setup.exe")]]
+  ? [["Linux", file("x86_64.AppImage")], ["Windows (preview)", file("x64-setup.exe")]]
   : [];

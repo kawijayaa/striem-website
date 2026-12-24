@@ -31,7 +31,7 @@ const build = `git clone ${repo}.git
 cd striem
 docker build -f desktop/Dockerfile -o dist .`;
 ---
-<Base title="Striem: query log files in KQL" description="Striem is a desktop app for Linux and Windows that opens JSON, CSV, EVTX, Zeek, IIS and text logs and queries them in KQL, offline. There's also a server for running CTFs." bare>
+<Base title="Striem: query log files in KQL" description="Striem is a desktop app for Linux, with a Windows preview, that opens JSON, CSV, EVTX, Zeek, IIS and text logs and queries them in KQL, offline. There's also a server for running CTFs." bare>
   <main id="main">
     <div class="scene">
       <Pile columns={columns} />
@@ -98,7 +98,7 @@ docker build -f desktop/Dockerfile -o dist .`;
       <h2>What it doesn't do</h2>
       <ul>
         <li>Live ingestion or alerts. It only reads the files you open.</li>
-        <li>macOS. The app is for 64-bit Linux and Windows.</li>
+        <li>macOS. The app is for 64-bit Linux, with a preview for Windows.</li>
         <li>Long queries. They're cut off after 5 seconds, and you see at most 1,000 rows or 4 MiB. Exporting gets you every row, and can take ten minutes.</li>
         <li><code>reduce</code>, <code>hll</code> and <a href="/docs/kql">a few other bits of KQL</a>.</li>
       </ul>
@@ -114,7 +114,7 @@ docker build -f desktop/Dockerfile -o dist .`;
         <Code code={build} lang="bash" theme={theme} />
         <p>That leaves an AppImage and a Windows installer in <code>dist/</code>. More in the <a href="/docs/desktop#install">install notes</a>.</p>
       )}
-      <p>If you don't have any logs handy, <a href="/sample/striem-sample.zip">download the sample</a> and open the three log files in it.</p>
+      <p>If you don't have any logs handy, download <a href="/sample/signins.ndjson" download>signins.ndjson</a>, <a href="/sample/processes.csv" download>processes.csv</a> and <a href="/sample/proxy.log" download>proxy.log</a> and open them together. They're from a made-up break-in.</p>
     </section>
   </main>
 </Base>

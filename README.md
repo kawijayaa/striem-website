@@ -17,10 +17,10 @@ Push this folder to a Git repository, then:
 - **Netlify:** Add new project > Import an existing project, pick the
   repository, Deploy.
 
-Neither needs settings; `vercel.json` and `netlify.toml` have them. Both tell
-the build the site's address, which goes into canonical links, share previews
-and the download command on the CTF page. Elsewhere, or to override it, set
-`SITE_URL=https://example.com`. After adding a custom domain, deploy again.
+Neither needs settings; `vercel.json` and `netlify.toml` have them. The site's
+address, <https://striem.k3ng.xyz>, is in `astro.config.mjs`. It goes into
+canonical links, share previews and the commands that download the sample. Set
+`SITE_URL` to build for another one.
 
 ## Edit
 
@@ -43,6 +43,6 @@ and the download command on the CTF page. Elsewhere, or to override it, set
    `src/assets/desktop.png`, `workspace.png` and `guide/workspaces.png` show the
    desktop app and are taken by hand.
 4. Once somebody has tried the app on Windows, take the preview notes out of
-   `src/pages/index.astro` and `src/components/DesktopInstall.astro`.
+   `src/site.ts`, `src/pages/index.astro` and `src/components/DesktopInstall.astro`.
 
 `tools/make-sample.py` generates the sample logs. Everything in them is made up.

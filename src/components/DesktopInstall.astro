@@ -21,6 +21,6 @@ docker build -f desktop/Dockerfile -o dist .`;
 <p>You'll need Ubuntu 24.04, Debian 13, Fedora 40 or something newer, for GTK 4.10 and WebKitGTK 6.0. If either is missing, the AppImage tells you what to install.</p>
 <Code code={`chmod +x ${name}\n./${name}`} lang="bash" theme={theme} />
 <p>Run it with <code>--install</code> to add it to your application menu, or <code>--remove</code> to take it out again.</p>
-<h3>Windows</h3>
-<p>The Windows version is a preview. It passes its tests on Windows, but nobody has tried the window on a real PC yet, so please <a href={`${repo}/issues`}>report</a> anything that looks off.</p>
+<h3>Windows (preview)</h3>
+<p>The Windows version passes its tests on Windows, but nobody has tried the window on a real PC yet, so please <a href={`${repo}/issues`}>report</a> anything that looks off.</p>
 <p>Windows will warn you about the installer because it isn't signed. It doesn't need admin rights. If the window won't open on an older Windows 10, install Microsoft's WebView2 Runtime.</p>

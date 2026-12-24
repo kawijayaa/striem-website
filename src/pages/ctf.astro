@@ -11,8 +11,9 @@ const teams = `TEAM=red PORT=8101 STRIEM_VERSION=${version} STRIEM_ACCESS_KEY=<r
 
 TEAM=blue PORT=8102 STRIEM_VERSION=${version} STRIEM_ACCESS_KEY=<blue-key> \\
   docker compose -f compose.example.yaml -p striem-blue up -d`;
-const run = `curl -LO ${new URL("/sample/striem-sample.zip", Astro.site)}
-unzip striem-sample.zip
+const run = `mkdir -p striem-sample
+curl --output-dir striem-sample \\
+  -O "${new URL("/sample/", Astro.site)}{challenge.yaml,signins.ndjson,processes.csv,proxy.log}"
 docker run --rm -p 127.0.0.1:8080:8080 \\
   -v "$PWD/striem-sample:/config:ro" \\
   -e STRIEM_CONFIG=/config/challenge.yaml \\
@@ -74,7 +75,7 @@ docker run --rm -p 127.0.0.1:8080:8080 \\
     <section class="start" id="sample">
       <h2>Play the sample</h2>
       <Code code={run} lang="bash" theme={theme} />
-      <p>You'll need Docker. Once it's running, open <a href="http://localhost:8080">localhost:8080</a> and press Tasks. On Windows, use the commands in the <a href="/docs/quick-start">guide</a>.</p>
+      <p>You'll need Docker. The sample is four text files, and you can <a href="/docs/quick-start#get-the-sample">read them first</a>. Once it's running, open <a href="http://localhost:8080">localhost:8080</a> and press Tasks. On Windows, use the commands in the <a href="/docs/quick-start">guide</a>.</p>
     </section>
   </main>
 </Base>

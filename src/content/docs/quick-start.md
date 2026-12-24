@@ -41,7 +41,7 @@ Run this from the same place. On Linux or macOS:
 docker run --rm -p 127.0.0.1:8080:8080 \
   -v "$PWD/striem-sample:/config:ro" \
   -e STRIEM_CONFIG=/config/challenge.yaml \
-  ghcr.io/kawijayaa/striem:2.2.0
+  ghcr.io/kawijayaa/striem:LATEST
 ```
 
 In PowerShell on Windows:
@@ -50,7 +50,7 @@ In PowerShell on Windows:
 docker run --rm -p 127.0.0.1:8080:8080 `
   -v "${PWD}/striem-sample:/config:ro" `
   -e STRIEM_CONFIG=/config/challenge.yaml `
-  ghcr.io/kawijayaa/striem:2.2.0
+  ghcr.io/kawijayaa/striem:LATEST
 ```
 
 Open [localhost:8080](http://localhost:8080) once the log says `msg=ready`. You can ignore the warning about the missing access key, since only your own machine can reach that port.

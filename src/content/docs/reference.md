@@ -34,7 +34,7 @@ docker run -d --name striem --restart unless-stopped -p 127.0.0.1:8080:8080 \
   -e STRIEM_CONFIG=/config/challenge.yaml \
   -e STRIEM_ACCESS_KEY="$KEY" \
   --read-only --cap-drop ALL --security-opt no-new-privileges:true \
-  --memory 3g --cpus 4 --pids-limit 256 ghcr.io/kawijayaa/striem:2.2.0
+  --memory 3g --cpus 4 --pids-limit 256 ghcr.io/kawijayaa/striem:LATEST
 ```
 
 The image has a health check built in, so `docker ps` shows it as healthy once the logs are loaded.

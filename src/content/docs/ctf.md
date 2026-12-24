@@ -45,10 +45,10 @@ openssl rand -hex 24
 And start a Compose project for each:
 
 ```bash
-TEAM=red PORT=8101 STRIEM_VERSION=2.2.0 STRIEM_ACCESS_KEY=<red-key> \
+TEAM=red PORT=8101 STRIEM_VERSION=LATEST STRIEM_ACCESS_KEY=<red-key> \
   docker compose -f compose.example.yaml -p striem-red up -d
 
-TEAM=blue PORT=8102 STRIEM_VERSION=2.2.0 STRIEM_ACCESS_KEY=<blue-key> \
+TEAM=blue PORT=8102 STRIEM_VERSION=LATEST STRIEM_ACCESS_KEY=<blue-key> \
   docker compose -f compose.example.yaml -p striem-blue up -d
 ```
 

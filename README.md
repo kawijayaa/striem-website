@@ -32,17 +32,25 @@ canonical links, share previews and the commands that download the sample. Set
 
 ## When Striem releases
 
-1. Change both versions in `src/site.ts`, and the one in the guide:
-   `grep -rn '2\.2\.0' src/content src/site.ts`. `desktopVersion` makes the
-   download links, so the GitHub release needs `Striem-2.2.0-x86_64.AppImage`
-   and `Striem-2.2.0-x64-setup.exe`, with the new version in their names.
-2. Start the new version on the sample, as the quick start says.
-3. `node tools/record-hunt.mjs` records the front page's query results and the
-   KQL lists. `tools/screenshots.mjs` retakes the screenshots; its first lines
-   say how to run it, and `tools/guide-shots.mjs` does the same for the guide's.
-   `src/assets/desktop.png`, `workspace.png` and `guide/workspaces.png` show the
-   desktop app and are taken by hand.
+The site takes the version from Striem's latest release each time it builds:
+the downloads, the Docker commands and the guide. In the guide's code blocks
+it is written `LATEST`. A build stops if the release lacks
+`Striem-<version>-x86_64.AppImage`, `Striem-<version>-x64-setup.exe` or its
+Docker image, and the site that is up stays up. `STRIEM_VERSION=2.2.0` builds
+for a given one.
+
+Publishing a release in the Striem repository starts a build, through a
+Netlify build hook. These still need a person:
+
+1. Start the new version on the sample, as the quick start says.
+2. `node tools/record-hunt.mjs` records the front page's query results and the
+   KQL lists. Then change the version named in `src/content/docs/kql.md`.
+3. If the interface changed, `tools/screenshots.mjs` retakes the screenshots;
+   its first lines say how to run it, and `tools/guide-shots.mjs` does the same
+   for the guide's. `src/assets/desktop.png`, `workspace.png` and
+   `guide/workspaces.png` show the desktop app and are taken by hand.
 4. Once somebody has tried the app on Windows, take the preview notes out of
-   `src/site.ts`, `src/pages/index.astro` and `src/components/DesktopInstall.astro`.
+   `src/release.mjs`, `src/pages/index.astro` and
+   `src/components/DesktopInstall.astro`.
 
 `tools/make-sample.py` generates the sample logs. Everything in them is made up.

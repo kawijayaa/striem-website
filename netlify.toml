@@ -4,3 +4,9 @@
 
 [build.environment]
   NODE_VERSION = "22"
+
+# Browsers show the sample files instead of downloading them.
+[[headers]]
+  for = "/sample/*"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"

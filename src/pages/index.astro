@@ -1,11 +1,9 @@
 ---
 import { Image } from "astro:assets";
-import { Code } from "astro:components";
 import Base from "../layouts/Base.astro";
 import Pile from "../components/Pile.astro";
 import hunt from "../data/hunt.json";
-import { theme } from "../highlight.mjs";
-import { desktopVersion, downloads, repo } from "../site";
+import { downloads } from "../release.mjs";
 import workspace from "../assets/workspace.png";
 import desktop from "../assets/desktop.png";
 
@@ -27,9 +25,6 @@ const formats = [
   ["IIS", "Also CloudFront and other logs with a #Fields: line"],
   ["Text", "One record per line. A regular expression splits it into columns."],
 ];
-const build = `git clone ${repo}.git
-cd striem
-docker build -f desktop/Dockerfile -o dist .`;
 ---
 <Base title="Striem: query log files in KQL" description="Striem is a desktop app for Linux, with a Windows preview, that opens JSON, CSV, EVTX, Zeek, IIS and text logs and queries them in KQL, offline. There's also a server for running CTFs." bare>
   <main id="main">
@@ -39,9 +34,7 @@ docker build -f desktop/Dockerfile -o dist .`;
         <h1>Point KQL at a&nbsp;pile of&nbsp;logs</h1>
         <div class="lede">
           <p>Striem is a desktop app that opens log files and lets you query them in KQL, offline.</p>
-          <p class="act">{desktopVersion
-            ? downloads.map(([system, url], i) => <><a class:list={["button", i > 0 && "line"]} href={url}>Download for {system}</a>{" "}</>)
-            : <><a class="button" href="#get">Build it</a> <a class="button line" href={repo}>GitHub</a></>}</p>
+          <p class="act">{downloads.map(([system, url], i) => <><a class:list={["button", i > 0 && "line"]} href={url}>Download for {system}</a>{" "}</>)}</p>
         </div>
         <p class="note">{total(0, 1, 2, 3)} sign-ins from the sample logs</p>
       </section>
@@ -106,14 +99,8 @@ docker build -f desktop/Dockerfile -o dist .`;
 
     <section class="start" id="get">
       <h2>Get Striem</h2>
-      {desktopVersion ? (
-        <p class="act">{downloads.map(([system, url]) => <><a class="button" href={url}>Download for {system}</a>{" "}</>)}</p>
-        <p>The Windows version is a preview that hasn't been tried on a real PC yet, and Windows will warn you that the installer isn't signed. On Linux you'll need Ubuntu 24.04, Debian 13, Fedora 40 or newer. More in the <a href="/docs/desktop#install">install notes</a>.</p>
-      ) : (
-        <p>The app isn't released yet, but you can build it for Linux and Windows with Docker:</p>
-        <Code code={build} lang="bash" theme={theme} />
-        <p>That leaves an AppImage and a Windows installer in <code>dist/</code>. More in the <a href="/docs/desktop#install">install notes</a>.</p>
-      )}
+      <p class="act">{downloads.map(([system, url]) => <><a class="button" href={url}>Download for {system}</a>{" "}</>)}</p>
+      <p>The Windows version is a preview that hasn't been tried on a real PC yet, and Windows will warn you that the installer isn't signed. On Linux you'll need Ubuntu 24.04, Debian 13, Fedora 40 or newer. More in the <a href="/docs/desktop#install">install notes</a>.</p>
       <p>If you don't have any logs handy, download <a href="/sample/signins.ndjson" download>signins.ndjson</a>, <a href="/sample/processes.csv" download>processes.csv</a> and <a href="/sample/proxy.log" download>proxy.log</a> and open them together. They're from a made-up break-in.</p>
     </section>
   </main>

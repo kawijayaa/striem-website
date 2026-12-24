@@ -1,7 +1,7 @@
 ---
 import "@fontsource-variable/archivo/wdth.css";
 import "../styles/site.css";
-import { repo } from "../site";
+import { repo } from "../release.mjs";
 
 interface Props { title: string; description: string; bare?: boolean; share?: string }
 const { title, description, bare = false, share = "/share.png" } = Astro.props;

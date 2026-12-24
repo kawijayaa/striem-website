@@ -3,6 +3,8 @@
 The front page and guide for [Striem](https://github.com/kawijayaa/striem).
 It is an [Astro](https://astro.build) site that builds to static files in `dist/`.
 
+[![The front page: "Point KQL at a pile of logs" above a chart of sign-ins](.github/screenshot.png)](https://striem.k3ng.xyz)
+
 ```bash
 npm install
 npm run dev      # http://localhost:4321

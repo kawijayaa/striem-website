@@ -1,0 +1,14 @@
+---
+// What the released version's own schema reports; see tools/record-hunt.mjs.
+import kql from "../data/kql.json";
+const lists = [["Operators", kql.operators], ["Aggregates", kql.aggregates], ["Functions", kql.functions]] as const;
+---
+{lists.map(([title, names]) => (
+  <h2 id={title.toLowerCase()}>{title}</h2>
+  <p class="names">{names.map((n) => <><code>{n}</code>{" "}</>)}</p>
+))}
+
+<style>
+  .names { column-width: 15em; column-gap: 24px; }
+  .names code { display: block; }
+</style>

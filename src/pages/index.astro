@@ -1,0 +1,202 @@
+---
+import { Image } from "astro:assets";
+import { Code } from "astro:components";
+import Base from "../layouts/Base.astro";
+import Pile from "../components/Pile.astro";
+import hunt from "../data/hunt.json";
+import { theme } from "../highlight.mjs";
+import { desktopVersion, downloads, repo } from "../site";
+import workspace from "../assets/workspace.png";
+import desktop from "../assets/desktop.png";
+
+// Columns of sign-ins: ok, failed, attacker failed, attacker ok. The query
+// leaves out empty ten-minute bins, so put them back.
+const STEP = 600_000;
+const found = new Map(hunt.pile.rows.map(([t, ...counts]) => [Date.parse(String(t)), counts.map(Number)]));
+const times = [...found.keys()];
+const columns: number[][] = [];
+for (let t = Math.min(...times); t <= Math.max(...times); t += STEP) columns.push(found.get(t) ?? [0, 0, 0, 0]);
+const total = (...kinds: number[]) => columns.reduce((sum, c) => sum + kinds.reduce((n, k) => n + c[k], 0), 0).toLocaleString("en");
+
+const widths = [720, 1440, 2160, 2880];
+const formats = [
+  ["EVTX", "Windows event logs"],
+  ["JSON", "One object per line, an array, or an array inside an object, as CloudTrail writes them"],
+  ["CSV", "Any separator. JSON inside a cell is parsed."],
+  ["Zeek", "Tab-separated logs, with their types"],
+  ["IIS", "Also CloudFront and other logs with a #Fields: line"],
+  ["Text", "One record per line. A regular expression splits it into columns."],
+];
+const build = `git clone ${repo}.git
+cd striem
+docker build -f desktop/Dockerfile -o dist .`;
+---
+<Base title="Striem: query log files in KQL" description="Striem is a desktop app for Linux and Windows that opens JSON, CSV, EVTX, Zeek, IIS and text logs and queries them in KQL, offline. There's also a server for running CTFs." bare>
+  <main id="main">
+    <div class="scene">
+      <Pile columns={columns} />
+      <section class="hero" data-keep="0 1 2 3">
+        <h1>Point KQL at a&nbsp;pile of&nbsp;logs</h1>
+        <div class="lede">
+          <p>Striem is a desktop app that opens log files and lets you query them in KQL, offline.</p>
+          <p class="act">{desktopVersion
+            ? downloads.map(([system, url], i) => <><a class:list={["button", i > 0 && "line"]} href={url}>Download for {system}</a>{" "}</>)
+            : <><a class="button" href="#get">Build it</a> <a class="button line" href={repo}>GitHub</a></>}</p>
+        </div>
+        <p class="note">{total(0, 1, 2, 3)} sign-ins from the sample logs</p>
+      </section>
+      <section data-keep="1 2">
+        <h2><b>{total(1, 2)}</b> failed</h2>
+        <pre class="big">Signins{"\n"}| where Result == <s>"Failure"</s></pre>
+      </section>
+      <section data-keep="2">
+        <h2><b>{total(2)}</b> from one address</h2>
+        <pre class="big">Signins{"\n"}| where Result == <s>"Failure"</s>{"\n"}| where Client.IP == <s>"203.0.113.45"</s></pre>
+      </section>
+      <section data-keep="3">
+        <h2><b>{total(3)}</b> got through</h2>
+        <pre class="big">Signins{"\n"}| where Client.IP == <s>"203.0.113.45"</s>{"\n"}| where Result == <s>"Success"</s></pre>
+        <table>
+          <tbody>{hunt.success.rows.map(([time, user, app]) => <tr><td>{String(time).slice(11, 19)}</td><td>{user}</td><td>{app}</td></tr>)}</tbody>
+        </table>
+      </section>
+    </div>
+
+    <section class="desk">
+      <div>
+        <h2>Drop in your files</h2>
+        <p>Striem guesses the format and time field and shows you the first records, so you can fix anything it got wrong before it imports them. Your log files are only read, never changed.</p>
+      </div>
+      <div class="open"><Image src={desktop} widths={[720, 1360, 1958]} sizes="(min-width: 821px) 62vw, 160vw" alt="Striem Desktop about to open three log files, with the table name, format and time field filled in and the first records below." /></div>
+    </section>
+
+    <section class="work">
+      <h2>Click to filter</h2>
+      <p>Autocomplete covers your columns and the keys inside JSON fields. Click a row to open it, then press <kbd>=</kbd> on any value to filter by it.</p>
+      <div class="window"><Image src={workspace} widths={widths} sizes="(min-width: 821px) 100vw, 200vw" alt="The Striem workspace: tables and fields on the left, a KQL query above its histogram and results, and the selected sign-in's details on the right." /></div>
+    </section>
+
+    <section class="reads">
+      <h2 class="small">It reads</h2>
+      <ul>{formats.map(([name, text]) => <li><strong>{name}</strong><span>{text}</span></li>)}</ul>
+      <p>Gzipped files work too. A broken record stops the import with an error saying where it is, unless you tell Striem to skip it. <a href="/docs/desktop#open-files">Opening files</a></p>
+    </section>
+
+    <section class="ctf">
+      <p class="flag" aria-hidden="true">striem&#123;<i></i><i></i><i></i>&#125;</p>
+      <div class="pair">
+        <h2>Running a&nbsp;CTF?</h2>
+        <div>
+          <p>There's a server version for that. Players open it in their browser, work through your questions and get a flag at the end.</p>
+          <p>It works without questions too, if you just want your team looking at the same logs.</p>
+          <p><a class="button" href="/ctf">Striem for CTFs</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="stops pair">
+      <h2>What it doesn't do</h2>
+      <ul>
+        <li>Live ingestion or alerts. It only reads the files you open.</li>
+        <li>macOS. The app is for 64-bit Linux and Windows.</li>
+        <li>Long queries. They're cut off after 5 seconds, and you see at most 1,000 rows or 4 MiB. Exporting gets you every row, and can take ten minutes.</li>
+        <li><code>reduce</code>, <code>hll</code> and <a href="/docs/kql">a few other bits of KQL</a>.</li>
+      </ul>
+    </section>
+
+    <section class="start" id="get">
+      <h2>Get Striem</h2>
+      {desktopVersion ? (
+        <p class="act">{downloads.map(([system, url]) => <><a class="button" href={url}>Download for {system}</a>{" "}</>)}</p>
+        <p>The Windows version is a preview that hasn't been tried on a real PC yet, and Windows will warn you that the installer isn't signed. On Linux you'll need Ubuntu 24.04, Debian 13, Fedora 40 or newer. More in the <a href="/docs/desktop#install">install notes</a>.</p>
+      ) : (
+        <p>The app isn't released yet, but you can build it for Linux and Windows with Docker:</p>
+        <Code code={build} lang="bash" theme={theme} />
+        <p>That leaves an AppImage and a Windows installer in <code>dist/</code>. More in the <a href="/docs/desktop#install">install notes</a>.</p>
+      )}
+      <p>If you don't have any logs handy, <a href="/sample/striem-sample.zip">download the sample</a> and open the three log files in it.</p>
+    </section>
+  </main>
+</Base>
+
+<style>
+  section { position: relative; padding-inline: var(--side); }
+  h1, h2 { font-stretch: 125%; font-weight: 900; letter-spacing: -.045em; line-height: .9; }
+  h1 { font-size: clamp(50px, min(11.6vw, 16.5vh), 230px); }
+  @media (min-height: 800px) { h1 { font-size: clamp(50px, min(11.6vw, 19vh), 230px); } }
+  h2 { font-size: clamp(42px, 8.4vw, 168px); }
+  .button { display: inline-block; padding: 13px 24px; margin: 4px 8px 4px 0; background: #fff; color: #0b0c0e; border: 2px solid #fff; font-weight: 700; text-decoration: none; }
+  .button.line { background: var(--bg); color: #fff; }
+  .button:hover { background: var(--blue); border-color: var(--blue); color: #fff; }
+
+  .scene { position: relative; }
+  .scene h2 { font-size: clamp(42px, min(8.4vw, 14vh), 168px); }
+  .scene section { min-height: 100svh; padding-top: clamp(20px, 5vh, 60px); }
+  .scene section:not(.hero) { padding-top: 8vh; }
+  .scene .hero { min-height: calc(100svh + 6vh); padding-top: 92px; }
+  .lede { display: grid; grid-template-columns: minmax(0, 34em) auto; justify-content: space-between; align-items: center; gap: 16px 40px; margin-top: 28px; font-size: clamp(18px, 1.5vw, 23px); }
+  .lede p { margin: 0; }
+  .act { font-size: 17px; }
+  .note { position: absolute; right: var(--side); top: 60svh; max-width: 19em; margin: 0; font-size: 16px; }
+  .scene h2 b { color: var(--link); font-weight: inherit; }
+  pre.big { background: none; padding: 0; margin-top: 28px; font-size: clamp(17px, min(2.6vw, 4.2vh), 46px); line-height: 1.3; }
+  pre.big s { text-decoration: none; color: var(--shiki-token-string); }
+  .scene table { width: auto; margin-top: 24px; font-size: clamp(15px, 1.7vw, 24px); font-weight: 650; }
+  .scene td { border-color: var(--ink2); padding-right: clamp(14px, 3vw, 48px); }
+
+  .work { background: var(--blue); color: #fff; padding-top: clamp(56px, 8vw, 130px); overflow: hidden; }
+  .work p { max-width: 34em; margin: 28px 0 40px; font-size: clamp(18px, 1.5vw, 23px); }
+  .work kbd { padding: 0 7px; border: 1px solid #fff; border-radius: 3px; }
+  .window { margin-right: calc(-1 * var(--side) - 6vw); overflow: hidden; }
+  .window img { width: 100%; }
+
+  .desk { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 40px 5vw; align-items: center; padding-top: clamp(56px, 8vw, 130px); overflow: hidden; }
+  .desk h2 { margin-bottom: 28px; font-size: clamp(42px, 6.4vw, 124px); }
+  .desk p { font-size: clamp(17px, 1.35vw, 20px); }
+  .open { margin-right: calc(-1 * var(--side) - 5vw); }
+
+  .reads { padding-block: clamp(56px, 8vw, 130px); }
+  .reads h2 { margin-bottom: 24px; font-size: clamp(28px, 3vw, 48px); }
+  .reads ul { list-style: none; margin: 0 calc(-1 * var(--side)); padding: 0; border-top: 2px solid var(--ink); }
+  .reads li { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); align-items: center; gap: 4px 32px; padding: .6vw var(--side); border-bottom: 2px solid var(--ink); }
+  .reads strong { font: 900 clamp(56px, 11vw, 200px)/1 var(--ui); font-stretch: 125%; letter-spacing: -.05em; }
+  .reads span { font-size: clamp(17px, 1.5vw, 22px); }
+  .reads p { margin: 28px 0 0; }
+
+  .pair { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 28px 5vw; align-items: end; }
+  .pair h2, .start h2 { font-size: clamp(42px, 6.4vw, 124px); }
+  .pair > div, .pair > ul { font-size: clamp(17px, 1.35vw, 20px); }
+  .pair p:last-child { margin: 0; }
+  .flag { display: flex; align-items: center; margin: 0 0 clamp(32px, 5vw, 80px); font: 900 clamp(40px, 9.4vw, 190px)/1 var(--ui); font-stretch: 125%; letter-spacing: -.05em; color: var(--link); }
+  .flag i { flex: 1; height: .62em; margin-left: .1em; background: var(--link); }
+  .flag i:nth-of-type(2) { flex: .4; }
+  .flag i:last-of-type { flex: 1.5; margin-right: .1em; }
+
+  .stops { padding-block: clamp(64px, 9vw, 150px); align-items: start; }
+  .stops ul { margin: 0; padding-left: 1.1em; }
+  .stops li + li { margin-top: .8em; }
+
+  .start { background: var(--blue); color: #fff; padding-block: clamp(56px, 7vw, 110px); }
+  .start h2 { margin-bottom: 32px; }
+  .start :global(pre) { font-size: clamp(16px, 1.7vw, 25px); padding: 28px; --shiki-background: #0b0c0e; }
+  .start p { max-width: 44em; margin: 20px 0; }
+  .start p:last-child { margin-bottom: 0; }
+  .start a:not(.button) { color: inherit; }
+
+  @media (max-width: 820px) {
+    .lede, .pair, .desk, .reads li { grid-template-columns: minmax(0, 1fr); }
+    .reads li { padding-block: 14px; }
+    .note { display: none; }
+    .scene .hero { padding-top: 122px; }
+    .start :global(pre) { padding: 50px 18px 18px; }
+    .scene table { font-size: 14px; }
+    .scene td { padding-right: 10px; }
+  }
+  /* On a phone the whole window would be too small to read, so show part. */
+  @media (max-width: 600px) {
+    .window { aspect-ratio: 1; }
+    .window img { width: 225%; max-width: none; margin-left: -46%; }
+    .open { margin-right: calc(-1 * var(--side)); aspect-ratio: 1.05; overflow: hidden; }
+    .open img { width: 150%; max-width: none; }
+  }
+</style>

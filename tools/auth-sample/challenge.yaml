@@ -1,0 +1,11 @@
+challengeName: Harbour Lane
+
+datasets:
+  - name: Web server sign-ins
+    table: Auth
+    path: auth.log
+    pattern: '^(?P<time>\w{3} [ \d]\d [\d:]{8}) (?P<host>\S+) (?P<process>[^\[:]+)(?:\[(?P<pid>\d+)\])?: (?P<text>.*)$'
+    timestampPath: time
+    timestampFormat: Jan _2 15:04:05
+    timestampYear: 2026
+    timezone: Australia/Sydney

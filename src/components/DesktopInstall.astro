@@ -1,0 +1,26 @@
+---
+// The start of the desktop page, which depends on there being a release.
+import { Code } from "astro:components";
+import { theme } from "../highlight.mjs";
+import { desktopVersion, downloads, repo } from "../site";
+
+const name = `Striem-${desktopVersion ?? "0.0.0"}-x86_64.AppImage`;
+const build = `git clone ${repo}.git
+cd striem
+docker build -f desktop/Dockerfile -o dist .`;
+---
+<p>Striem Desktop is for looking through logs on your own machine. You open files directly instead of writing a manifest, and it works offline. If you're running a CTF you want <a href="/docs/ctf">the server</a>, because the app has no tasks or flags.</p>
+<h2 id="install">Install</h2>
+{desktopVersion ? (
+  <p>Download {desktopVersion} for 64-bit {downloads.map(([system, url], i) => <>{i > 0 && " and "}<a href={url}>{system}</a></>)}. The <a href={`${repo}/releases/tag/v${desktopVersion}`}>release</a> has checksums for both.</p>
+) : (
+  <p>There's no release yet, but you can build it with Docker. This puts a Linux AppImage and a Windows installer in <code>dist/</code>:</p>
+  <Code code={build} lang="bash" theme={theme} />
+)}
+<h3>Linux</h3>
+<p>You'll need Ubuntu 24.04, Debian 13, Fedora 40 or something newer, for GTK 4.10 and WebKitGTK 6.0. If either is missing, the AppImage tells you what to install.</p>
+<Code code={`chmod +x ${name}\n./${name}`} lang="bash" theme={theme} />
+<p>Run it with <code>--install</code> to add it to your application menu, or <code>--remove</code> to take it out again.</p>
+<h3>Windows</h3>
+<p>The Windows version is a preview. It passes its tests on Windows, but nobody has tried the window on a real PC yet, so please <a href={`${repo}/issues`}>report</a> anything that looks off.</p>
+<p>Windows will warn you about the installer because it isn't signed. It doesn't need admin rights. If the window won't open on an older Windows 10, install Microsoft's WebView2 Runtime.</p>

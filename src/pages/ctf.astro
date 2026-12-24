@@ -1,0 +1,152 @@
+---
+import { Image } from "astro:assets";
+import { Code } from "astro:components";
+import Base from "../layouts/Base.astro";
+import { theme } from "../highlight.mjs";
+import { image, version } from "../site";
+import tasks from "../assets/tasks.png";
+
+const teams = `TEAM=red PORT=8101 STRIEM_VERSION=${version} STRIEM_ACCESS_KEY=<red-key> \\
+  docker compose -f compose.example.yaml -p striem-red up -d
+
+TEAM=blue PORT=8102 STRIEM_VERSION=${version} STRIEM_ACCESS_KEY=<blue-key> \\
+  docker compose -f compose.example.yaml -p striem-blue up -d`;
+const run = `curl -LO ${new URL("/sample/striem-sample.zip", Astro.site)}
+unzip striem-sample.zip
+docker run --rm -p 127.0.0.1:8080:8080 \\
+  -v "$PWD/striem-sample:/config:ro" \\
+  -e STRIEM_CONFIG=/config/challenge.yaml \\
+  ${image}`;
+---
+<Base title="Striem for CTFs: log-hunting challenges in KQL" description="Host a CTF challenge on log files. Players query them in KQL from the browser, answer your questions and get a flag." share="/share-ctf.png" bare>
+  <main id="main">
+    <div class="scene">
+      <div class="rows" aria-hidden="true"><div><p>
+        <span>striem&#123;<i>payroll_</i></span><span><i>left_the_</i></span><span><i>harbour</i>&#125;</span>
+      </p></div></div>
+      <section class="hero" data-step>
+        <h1>Run a CTF on&nbsp;log&nbsp;files</h1>
+        <div class="lede">
+          <p>Striem's server gives each team a KQL workspace in the browser, with your logs, your questions and a flag at the end.</p>
+          <p class="act"><a class="button" href="#sample">Try the sample</a> <a class="button line" href="/docs/ctf">Set one up</a></p>
+        </div>
+      </section>
+      <section data-step>
+        <h2>Which IP address failed to sign in to every account?</h2>
+        <p>Questions go in the YAML file that lists your logs, along with every answer you'd accept.</p>
+      </section>
+      <section data-step>
+        <h2>Which user did that address then sign in as?</h2>
+        <p>A wrong answer puts the team on a cooldown. After ten on the same question, the wait doubles each time.</p>
+      </section>
+      <section data-step>
+        <h2>What is the name of the scheduled task created on that user's workstation?</h2>
+        <p>If you find a mistake in a question halfway through the event, you can fix it and clear everyone's progress on just that one.</p>
+      </section>
+      <section data-step>
+        <h2>Then they get the flag</h2>
+        <p>Teams paste it into your CTF platform like any other.</p>
+      </section>
+    </div>
+
+    <section class="players">
+      <h2>What players see</h2>
+      <div class="tasks"><Image src={tasks} widths={[720, 1360, 2040, 2720]} sizes="(min-width: 821px) 92vw, 160vw" alt="The task drawer open over the workspace, asking which IP address failed to sign in to every account." /></div>
+    </section>
+
+    <section class="start">
+      <h2>A container per&nbsp;team</h2>
+      <Code code={teams} lang="bash" theme={theme} />
+      <p>Each one has its own access key and progress. The key goes in the link you hand out, so players don't need accounts. Plan for 3 GB of memory per team, though an idle instance uses less than 100 MB.</p>
+      <p><a href="/docs/ctf#give-each-team-its-own">The whole setup, with HTTPS</a></p>
+    </section>
+
+    <section class="stops pair">
+      <h2>What players can't do</h2>
+      <ul>
+        <li>Reach the network, the filesystem or another team's instance from a query.</li>
+        <li>Take the instance down with a query that eats all its memory. Only that query dies.</li>
+        <li>Copy your dataset out quickly. Each client gets 50 MiB of results every ten minutes.</li>
+        <li>Point a known AI crawler or assistant at it. That goes by the user agent, so it won't stop anyone who fakes theirs.</li>
+      </ul>
+    </section>
+
+    <section class="start" id="sample">
+      <h2>Play the sample</h2>
+      <Code code={run} lang="bash" theme={theme} />
+      <p>You'll need Docker. Once it's running, open <a href="http://localhost:8080">localhost:8080</a> and press Tasks. On Windows, use the commands in the <a href="/docs/quick-start">guide</a>.</p>
+    </section>
+  </main>
+</Base>
+
+<script>
+  // Each question passed fills its part of the flag, and the last shows it.
+  const rows = document.querySelector<HTMLElement>(".rows")!;
+  const parts = [...rows.querySelectorAll("i")];
+  const steps = [...document.querySelectorAll<HTMLElement>("[data-step]")];
+  function follow() {
+    let step = 0;
+    steps.forEach((s, i) => { if (s.getBoundingClientRect().top < innerHeight * 0.55) step = i; });
+    parts.forEach((part, i) => part.classList.toggle("solved", step > i + 1));
+    rows.classList.toggle("done", step === steps.length - 1);
+  }
+  addEventListener("scroll", follow, { passive: true });
+  follow();
+</script>
+
+<style>
+  section { position: relative; padding-inline: var(--side); }
+  h1, h2 { font-stretch: 125%; font-weight: 900; letter-spacing: -.045em; line-height: .92; }
+  h1 { font-size: clamp(50px, min(10.4vw, 16vh), 210px); }
+  h2 { font-size: clamp(42px, 6.4vw, 124px); }
+  .button { display: inline-block; padding: 13px 24px; margin: 4px 8px 4px 0; background: #fff; color: #0b0c0e; border: 2px solid #fff; font-weight: 700; text-decoration: none; }
+  .button.line { background: var(--bg); color: #fff; }
+  .button:hover { background: var(--blue); border-color: var(--blue); color: #fff; }
+
+  .scene { position: relative; }
+  .scene section { min-height: 92svh; padding-top: 8vh; }
+  .scene section:last-of-type { min-height: 100svh; }
+  .scene .hero { min-height: 100svh; padding-top: 92px; }
+  .scene h2 { max-width: 15em; font-size: clamp(36px, min(6vw, 10vh), 116px); }
+  .scene section > p { max-width: 34em; margin: 24px 0 0; font-size: clamp(18px, 1.5vw, 23px); }
+  .lede { display: grid; grid-template-columns: minmax(0, 34em) auto; justify-content: space-between; align-items: center; gap: 16px 40px; margin-top: 28px; font-size: clamp(18px, 1.5vw, 23px); }
+  .lede p { margin: 0; }
+  .act { font-size: 17px; }
+
+  .rows { position: absolute; inset: 0; pointer-events: none; user-select: none; }
+  .rows div { position: sticky; top: 0; height: 100svh; }
+  .rows p { position: absolute; inset: auto var(--side) 2.5vh; margin: 0; font: 900 min(8.2vw, 12vh)/1 var(--ui); font-stretch: 125%; letter-spacing: -.05em; color: var(--link); white-space: nowrap; }
+  .rows span { display: flex; }
+  .rows i { margin: .06em 0 .06em .06em; padding-right: .06em; line-height: .88; font-style: normal; color: transparent; box-shadow: inset 0 0 0 2px var(--blue); transition: background .35s, color .35s, box-shadow .35s; }
+  .rows span:not(:first-child) i { margin-left: 0; }
+  .rows .solved { background: var(--blue); }
+  .rows.done i { background: transparent; box-shadow: none; color: #fff; }
+  .rows.done span:nth-child(2) i { transition-delay: .15s; }
+  .rows.done span:nth-child(3) i { transition-delay: .3s; }
+  @media (prefers-reduced-motion: reduce) { .rows i { transition: none !important; } }
+
+  .players { padding-block: clamp(56px, 8vw, 130px); }
+  .tasks { margin-top: 40px; border: 1px solid var(--line); overflow: hidden; }
+  .tasks img { width: 100%; aspect-ratio: 1360 / 480; object-fit: cover; object-position: top; }
+
+  .start { background: var(--blue); color: #fff; padding-block: clamp(56px, 7vw, 110px); }
+  .start h2 { margin-bottom: 32px; }
+  .start :global(pre) { font-size: clamp(16px, 1.5vw, 22px); padding: 28px; --shiki-background: #0b0c0e; }
+  .start p { max-width: 44em; margin: 20px 0 0; }
+  .start a { color: inherit; }
+
+  .pair { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 28px 5vw; align-items: start; }
+  .stops { padding-block: clamp(64px, 9vw, 150px); }
+  .stops ul { margin: 0; padding-left: 1.1em; font-size: clamp(17px, 1.35vw, 20px); }
+  .stops li + li { margin-top: .8em; }
+
+  @media (max-width: 820px) {
+    .lede, .pair { grid-template-columns: minmax(0, 1fr); }
+    .scene .hero { padding-top: 122px; }
+    .start :global(pre) { padding: 50px 18px 18px; }
+  }
+  @media (max-width: 600px) {
+    .tasks { aspect-ratio: 1.65; }
+    .tasks img { width: 165%; max-width: none; aspect-ratio: auto; }
+  }
+</style>

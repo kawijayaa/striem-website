@@ -1,0 +1,70 @@
+---
+import "@fontsource-variable/archivo/wdth.css";
+import "../styles/site.css";
+import { repo } from "../site";
+
+interface Props { title: string; description: string; bare?: boolean; share?: string }
+const { title, description, bare = false, share = "/share.png" } = Astro.props;
+const url = new URL(Astro.url.pathname, Astro.site);
+const here = Astro.url.pathname.replace(/\/$/, "");
+const links = [["/ctf", "For CTFs"], ["/docs/desktop", "Guide"], [repo, "GitHub"]];
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={url} />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={url} />
+    <meta property="og:image" content={new URL(share, Astro.site)} />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class:list={{ bare }}>
+      <nav class="top" aria-label="Site">
+        <a class="home" href="/">
+          <svg viewBox="0 0 32 32" fill="#3b7df5" aria-hidden="true"><rect x="8" y="2" width="20" height="4" rx="2"/><rect x="4" y="8" width="10" height="4" rx="2"/><rect x="8" y="14" width="16" height="4" rx="2"/><rect x="18" y="20" width="10" height="4" rx="2"/><rect x="4" y="26" width="20" height="4" rx="2"/></svg>
+          Striem
+        </a>
+        {links.map(([href, text]) => <a href={href} aria-current={here === href ? "page" : href.startsWith("/docs") && here.startsWith("/docs") ? "true" : undefined}>{text}</a>)}
+      </nav>
+    </header>
+    <slot />
+    <footer class="foot">
+      <p>Made by <a href="https://github.com/kawijayaa">kawijayaa</a> and open source under the <a href={`${repo}/blob/main/LICENSE`}>MIT license</a>. <a href={`${repo}/issues`}>Issues</a> and the <a href={`${repo}/blob/main/CHANGELOG.md`}>changelog</a> are on GitHub.</p>
+    </footer>
+    <script>
+      for (const pre of document.querySelectorAll("pre:not(.big)")) {
+        const box = document.createElement("div");
+        box.className = "code";
+        pre.replaceWith(box);
+        const button = document.createElement("button");
+        button.type = "button";
+        button.textContent = "Copy";
+        button.addEventListener("click", async () => {
+          try {
+            await navigator.clipboard.writeText(pre.textContent ?? "");
+            button.textContent = "Copied";
+          } catch {
+            getSelection()?.selectAllChildren(pre);
+            button.textContent = "Press Ctrl+C";
+          }
+          setTimeout(() => (button.textContent = "Copy"), 2000);
+        });
+        box.append(pre, button);
+      }
+    </script>
+  </body>
+</html>
+
+<style>
+  .bare { position: absolute; inset: 0 0 auto; z-index: 1; }
+  header:not(.bare) { border-bottom: 1px solid var(--line); }
+</style>

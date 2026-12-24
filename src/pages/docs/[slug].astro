@@ -1,0 +1,90 @@
+---
+import { getCollection, render } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import KqlLists from "../../components/KqlLists.astro";
+import DesktopInstall from "../../components/DesktopInstall.astro";
+
+export async function getStaticPaths() {
+  const pages = (await getCollection("docs")).sort((a, b) => a.data.order - b.data.order);
+  return pages.map((page, i) => ({ params: { slug: page.id }, props: { page, pages, next: pages[i + 1]?.data.group === "For a CTF" && page.data.group !== "For a CTF" ? undefined : pages[i + 1] } }));
+}
+const { page, pages, next } = Astro.props;
+const groups = [...new Set(pages.map((p) => p.data.group))];
+const { Content, headings } = await render(page);
+const lists = page.id === "kql" ? ["Operators", "Aggregates", "Functions"].map((text) => ({ slug: text.toLowerCase(), text })) : [];
+const install = page.id === "desktop" ? [{ slug: "install", text: "Install" }] : [];
+const sections = [...install, ...headings.filter((h) => h.depth === 2), ...lists];
+---
+<Base title={`${page.data.title} - Striem`} description={page.data.description}>
+  <div class="docs">
+    <nav aria-label="Documentation">
+      <div class="groups">
+        {groups.map((group) => (
+          <section>
+            <h2>{group}</h2>
+            <ul>
+              {pages.filter((p) => p.data.group === group).map((p) => (
+                <li>
+                  <a href={`/docs/${p.id}`} aria-current={p.id === page.id ? "page" : undefined}>{p.data.title}</a>
+                  {p.id === page.id && <ul>{sections.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ul>}
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </div>
+    </nav>
+    <main id="main">
+      <h1>{page.data.title}</h1>
+      {page.id === "desktop" && <DesktopInstall />}
+      <Content />
+      {page.id === "kql" && <KqlLists />}
+      {next && <p class="after">Next: <a href={`/docs/${next.id}`}>{next.data.title}</a></p>}
+    </main>
+  </div>
+</Base>
+
+<style>
+  .docs { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 0 clamp(28px, 5vw, 80px); padding: 0 var(--side); }
+  nav { padding: 40px 0; font-size: 16px; }
+  .groups { position: sticky; top: 24px; }
+  nav h2 { margin: 0 0 4px; font: 400 15px/1.5 var(--ui); letter-spacing: 0; color: var(--ink2); }
+  nav section + section { margin-top: 20px; }
+  ul { margin: 0; padding: 0; list-style: none; }
+  nav a { display: block; padding: 4px 0; color: var(--ink); text-decoration: none; }
+  nav a:hover { text-decoration: underline; }
+  nav [aria-current] { font-weight: 700; }
+  nav ul ul { padding: 0 0 8px 14px; }
+  nav ul ul a { color: var(--ink2); padding: 3px 0; }
+  main { max-width: 780px; padding: 36px 0 72px; }
+  h1 { font-size: clamp(34px, 4vw, 48px); margin-bottom: 22px; }
+  main :global(h2) { font-size: 25px; margin: 48px 0 14px; }
+  main :global(p > img) { margin: 4px 0 24px; border: 1px solid var(--line); }
+  /* These two are narrow, so they keep their real size: half the pixels. */
+  main :global(img[src*="details"]) { width: 462px; }
+  main :global(img[src*="palette"]) { width: 640px; }
+  main :global(h3) { margin: 30px 0 10px; }
+  main :global(pre), main :global(.code) { margin-bottom: 18px; }
+  main :global(.code pre) { margin: 0; }
+  main :global(table) { margin-bottom: 20px; display: block; overflow-x: auto; }
+  main :global(thead:not(:has(th:not(:empty)))) { display: none; }
+  main :global(td:first-child code) { overflow-wrap: normal; }
+  main :global(ul), main :global(ol) { margin: 0 0 1em; padding-left: 1.3em; }
+  main :global(ul) { list-style: disc; }
+  main :global(li + li) { margin-top: .4em; }
+  main :global(kbd) { padding: 0 5px; border: 1px solid var(--line); border-radius: 3px; }
+  .after { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); }
+  @media (max-width: 820px) {
+    .docs { grid-template-columns: minmax(0, 1fr); }
+    nav { padding: 18px 0; border-bottom: 1px solid var(--line); }
+    .groups { position: static; }
+    nav section + section { margin-top: 8px; }
+    nav section > ul { display: flex; flex-wrap: wrap; gap: 0 20px; }
+    nav ul ul { display: none; }
+    main { padding-top: 26px; }
+  }
+  @media (max-width: 600px) {
+    main :global(p:has(> img)) { overflow-x: auto; }
+    main :global(p > img) { max-width: none; width: 640px; }
+  }
+</style>

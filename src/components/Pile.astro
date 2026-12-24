@@ -1,10 +1,12 @@
 ---
 // The pile: one bar per sign-in. Each [data-keep] section names the kinds of
 // bar that survive its query; the rest fade and the survivors drop.
-interface Props { columns: number[][] }
-const { columns } = Astro.props;
+// On the first screen the pile piles up, and pointing at a column puts its time
+// and count in the .note.
+interface Props { columns: number[][]; start: number; step: number }
+const { columns, start, step } = Astro.props;
 ---
-<div class="pile" aria-hidden="true"><div><canvas data-columns={JSON.stringify(columns)}></canvas></div></div>
+<div class="pile" aria-hidden="true"><div><canvas data-columns={JSON.stringify(columns)} data-start={start} data-step={step}></canvas></div></div>
 
 <style>
   .pile { position: absolute; inset: 0; pointer-events: none; }
@@ -13,88 +15,116 @@ const { columns } = Astro.props;
 </style>
 
 <script>
-  const canvas = document.querySelector<HTMLCanvasElement>(".pile canvas")!;
-  const context = canvas.getContext("2d")!;
-  const columns: number[][] = JSON.parse(canvas.dataset.columns!);
-  const sections = [...document.querySelectorAll<HTMLElement>("[data-keep]")];
-  const still = matchMedia("(prefers-reduced-motion: reduce)");
+  import { everyVisit } from "../visit";
 
-  // y is the height in the stack, lit is 0 for a bar the query dropped.
-  type Bar = { x: number; kind: number; y: number; lit: number; fromY: number; fromLit: number; toY: number; toLit: number };
-  const bars: Bar[] = columns.flatMap((counts, x) => {
-    let y = 0;
-    return counts.flatMap((n, kind) => Array.from({ length: n }, () => {
-      const bar = { x, kind, y, lit: 1, fromY: y, fromLit: 1, toY: y, toLit: 1 };
-      y++;
-      return bar;
-    }));
+  everyVisit((signal) => {
+    const canvas = document.querySelector<HTMLCanvasElement>(".pile canvas");
+    if (!canvas) return;
+    const context = canvas.getContext("2d")!;
+    const columns: number[][] = JSON.parse(canvas.dataset.columns!);
+    const sections = [...document.querySelectorAll<HTMLElement>("[data-keep]")];
+    const still = matchMedia("(prefers-reduced-motion: reduce)");
+
+    // y is the height in the stack, lit is 0 for a bar the query dropped.
+    type Bar = { x: number; kind: number; y: number; lit: number; fromY: number; fromLit: number; toY: number; toLit: number };
+    const bars: Bar[] = columns.flatMap((counts, x) => {
+      let y = 0;
+      return counts.flatMap((n, kind) => Array.from({ length: n }, () => {
+        const bar = { x, kind, y, lit: 1, fromY: y, fromLit: 1, toY: y, toLit: 1 };
+        y++;
+        return bar;
+      }));
+    });
+    const tallest = Math.max(...columns.map((c) => c.reduce((a, b) => a + b)));
+    const TIME = 650, SPREAD = 350;
+    let stage = -1, started = 0, frame = 0, over = -1;
+
+    function draw() {
+      const { width, height } = canvas;
+      const step = width / columns.length, rise = height / tallest;
+      context.clearRect(0, 0, width, height);
+      // Alone, a few bars would be specks, so the last ones grow.
+      const few = stage === sections.length - 1;
+      for (const pass of [0, 1]) for (const bar of bars) {
+        const kept = bar.toLit === 1;
+        if (kept !== (pass === 1)) continue;
+        const tall = few && kept ? 1 + 27 * bar.lit : 1;
+        context.globalAlpha = kept ? 1 : 0.16 + 0.84 * bar.lit;
+        context.fillStyle = kept && (stage > 0 || bar.x === over) ? "#fff" : "#2f6df0";
+        context.fillRect(bar.x * step + step * 0.08, height - (bar.y + 1) * rise * tall, step * 0.84, Math.max(1, rise * tall * (tall > 1 ? 1 : 0.74)));
+      }
+    }
+
+    function tick(now: number) {
+      let moving = false;
+      for (const bar of bars) {
+        const t = Math.min(1, Math.max(0, (now - started - (SPREAD * bar.x) / columns.length) / TIME));
+        const eased = 1 - (1 - t) ** 3;
+        bar.y = bar.fromY + (bar.toY - bar.fromY) * eased;
+        bar.lit = bar.fromLit + (bar.toLit - bar.fromLit) * eased;
+        if (t < 1) moving = true;
+      }
+      draw();
+      frame = moving ? requestAnimationFrame(tick) : 0;
+    }
+
+    function show(next: number) {
+      if (next === stage) return;
+      if (stage < 0 && next === 0 && !still.matches) for (const bar of bars) bar.y = 0;
+      stage = next;
+      point(-1);
+      const keep = sections[next].dataset.keep!.split(" ").map(Number);
+      const kept = columns.map(() => 0);
+      const seen = columns.map(() => 0);
+      for (const bar of bars) {
+        const stays = keep.includes(bar.kind);
+        bar.fromY = bar.y;
+        bar.fromLit = bar.lit;
+        bar.toY = stays ? kept[bar.x]++ : seen[bar.x];
+        bar.toLit = stays ? 1 : 0;
+        seen[bar.x]++;
+      }
+      cancelAnimationFrame(frame);
+      started = still.matches ? -1e6 : performance.now();
+      if (still.matches) tick(performance.now());
+      else frame = requestAnimationFrame(tick);
+    }
+
+    const note = document.querySelector<HTMLElement>(".note")!;
+    const total = note.textContent;
+    const clock = (column: number) => new Date(Number(canvas.dataset.start) + column * Number(canvas.dataset.step)).toISOString().slice(11, 16);
+
+    function point(column: number) {
+      if (column === over) return;
+      over = column;
+      const count = columns[column]?.reduce((a, b) => a + b);
+      note.textContent = count === undefined ? total : `${clock(column)} to ${clock(column + 1)}, ${count} sign-in${count === 1 ? "" : "s"}`;
+      if (!frame) draw();
+    }
+
+    function follow() {
+      const line = innerHeight * 0.55;
+      let current = 0;
+      sections.forEach((section, i) => { if (section.getBoundingClientRect().top < line) current = i; });
+      show(current);
+    }
+
+    const resized = new ResizeObserver(() => {
+      const scale = Math.min(devicePixelRatio, 2);
+      canvas.width = canvas.clientWidth * scale;
+      canvas.height = canvas.clientHeight * scale;
+      draw();
+    });
+    resized.observe(canvas);
+    addEventListener("scroll", follow, { passive: true, signal });
+    addEventListener("pointermove", (event) => {
+      if (event.pointerType !== "mouse") return;
+      const box = canvas.getBoundingClientRect();
+      const inside = stage === 0 && event.clientY >= box.top && event.clientY < box.bottom && event.clientX < box.right;
+      point(inside ? Math.floor(((event.clientX - box.left) / box.width) * columns.length) : -1);
+    }, { passive: true, signal });
+    document.documentElement.addEventListener("pointerleave", () => point(-1), { signal });
+    signal.addEventListener("abort", () => { resized.disconnect(); cancelAnimationFrame(frame); });
+    follow();
   });
-  const tallest = Math.max(...columns.map((c) => c.reduce((a, b) => a + b)));
-  const TIME = 650, SPREAD = 350;
-  let stage = -1, started = 0, frame = 0;
-
-  function draw() {
-    const { width, height } = canvas;
-    const step = width / columns.length, rise = height / tallest;
-    context.clearRect(0, 0, width, height);
-    // Alone, a few bars would be specks, so the last ones grow.
-    const few = stage === sections.length - 1;
-    for (const pass of [0, 1]) for (const bar of bars) {
-      const kept = bar.toLit === 1;
-      if (kept !== (pass === 1)) continue;
-      const tall = few && kept ? 1 + 27 * bar.lit : 1;
-      context.globalAlpha = kept ? 1 : 0.16 + 0.84 * bar.lit;
-      context.fillStyle = kept && stage > 0 ? "#fff" : "#2f6df0";
-      context.fillRect(bar.x * step + step * 0.08, height - (bar.y + 1) * rise * tall, step * 0.84, Math.max(1, rise * tall * (tall > 1 ? 1 : 0.74)));
-    }
-  }
-
-  function tick(now: number) {
-    let moving = false;
-    for (const bar of bars) {
-      const t = Math.min(1, Math.max(0, (now - started - (SPREAD * bar.x) / columns.length) / TIME));
-      const eased = 1 - (1 - t) ** 3;
-      bar.y = bar.fromY + (bar.toY - bar.fromY) * eased;
-      bar.lit = bar.fromLit + (bar.toLit - bar.fromLit) * eased;
-      if (t < 1) moving = true;
-    }
-    draw();
-    frame = moving ? requestAnimationFrame(tick) : 0;
-  }
-
-  function show(next: number) {
-    if (next === stage) return;
-    stage = next;
-    const keep = sections[next].dataset.keep!.split(" ").map(Number);
-    const kept = columns.map(() => 0);
-    const seen = columns.map(() => 0);
-    for (const bar of bars) {
-      const stays = keep.includes(bar.kind);
-      bar.fromY = bar.y;
-      bar.fromLit = bar.lit;
-      bar.toY = stays ? kept[bar.x]++ : seen[bar.x];
-      bar.toLit = stays ? 1 : 0;
-      seen[bar.x]++;
-    }
-    cancelAnimationFrame(frame);
-    started = still.matches ? -1e6 : performance.now();
-    if (still.matches) tick(performance.now());
-    else frame = requestAnimationFrame(tick);
-  }
-
-  function follow() {
-    const line = innerHeight * 0.55;
-    let current = 0;
-    sections.forEach((section, i) => { if (section.getBoundingClientRect().top < line) current = i; });
-    show(current);
-  }
-
-  new ResizeObserver(() => {
-    const scale = Math.min(devicePixelRatio, 2);
-    canvas.width = canvas.clientWidth * scale;
-    canvas.height = canvas.clientHeight * scale;
-    draw();
-  }).observe(canvas);
-  addEventListener("scroll", follow, { passive: true });
-  follow();
 </script>

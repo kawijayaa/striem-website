@@ -81,18 +81,23 @@ docker run --rm -p 127.0.0.1:8080:8080 \\
 </Base>
 
 <script>
+  import { everyVisit } from "../visit";
+
   // Each question passed fills its part of the flag, and the last shows it.
-  const rows = document.querySelector<HTMLElement>(".rows")!;
-  const parts = [...rows.querySelectorAll("i")];
-  const steps = [...document.querySelectorAll<HTMLElement>("[data-step]")];
-  function follow() {
-    let step = 0;
-    steps.forEach((s, i) => { if (s.getBoundingClientRect().top < innerHeight * 0.55) step = i; });
-    parts.forEach((part, i) => part.classList.toggle("solved", step > i + 1));
-    rows.classList.toggle("done", step === steps.length - 1);
-  }
-  addEventListener("scroll", follow, { passive: true });
-  follow();
+  everyVisit((signal) => {
+    const rows = document.querySelector<HTMLElement>(".rows");
+    if (!rows) return;
+    const parts = [...rows.querySelectorAll("i")];
+    const steps = [...document.querySelectorAll<HTMLElement>("[data-step]")];
+    function follow() {
+      let step = 0;
+      steps.forEach((s, i) => { if (s.getBoundingClientRect().top < innerHeight * 0.55) step = i; });
+      parts.forEach((part, i) => part.classList.toggle("solved", step > i + 1));
+      rows.classList.toggle("done", step === steps.length - 1);
+    }
+    addEventListener("scroll", follow, { passive: true, signal });
+    follow();
+  });
 </script>
 
 <style>
@@ -118,10 +123,10 @@ docker run --rm -p 127.0.0.1:8080:8080 \\
   .rows div { position: sticky; top: 0; height: 100svh; }
   .rows p { position: absolute; inset: auto var(--side) 2.5vh; margin: 0; font: 900 min(8.2vw, 12vh)/1 var(--ui); font-stretch: 125%; letter-spacing: -.05em; color: var(--link); white-space: nowrap; }
   .rows span { display: flex; }
-  .rows i { margin: .06em 0 .06em .06em; padding-right: .06em; line-height: .88; font-style: normal; color: transparent; box-shadow: inset 0 0 0 2px var(--blue); transition: background .35s, color .35s, box-shadow .35s; }
+  .rows i { margin: .06em 0 .06em .06em; padding-right: .06em; line-height: .88; font-style: normal; color: transparent; box-shadow: inset 0 0 0 2px var(--blue); background: linear-gradient(var(--blue), var(--blue)) no-repeat 0 / 0 100%; transition: background-size .4s cubic-bezier(.2, .7, .2, 1), color .35s, box-shadow .35s; }
   .rows span:not(:first-child) i { margin-left: 0; }
-  .rows .solved { background: var(--blue); }
-  .rows.done i { background: transparent; box-shadow: none; color: #fff; }
+  .rows .solved { background-size: 100% 100%; }
+  .rows.done i { background-position: 100%; background-size: 0 100%; box-shadow: none; color: #fff; }
   .rows.done span:nth-child(2) i { transition-delay: .15s; }
   .rows.done span:nth-child(3) i { transition-delay: .3s; }
   @media (prefers-reduced-motion: reduce) { .rows i { transition: none !important; } }

@@ -72,6 +72,40 @@ th { font-weight: 650; border-bottom-color: var(--ink2); }
 .foot { padding: 32px var(--side) 48px; border-top: 1px solid var(--line); color: var(--ink2); font-size: 16px; }
 .foot p { max-width: 70ch; margin: 0 0 .5em; }
 
+/* Pressing moves a button, and a section you jump to lights up for a moment.
+   The mark's bars line up on the left when you point at it. */
+@media (prefers-reduced-motion: no-preference) {
+  .button, .code button { transition: background-color .12s, border-color .12s, color .12s, translate .12s; }
+  .button:active, .code button:active { translate: 0 2px; transition-duration: 0s; }
+  .home rect { transition: translate .25s cubic-bezier(.2, .7, .2, 1); }
+  .home rect:nth-child(even) { transition-delay: .04s; }
+  .home:is(:hover, :focus-visible) rect { translate: var(--left); }
+  :is(h2, h3):target { animation: arrive 1.2s ease-out; }
+}
+/* Between pages, five blue bars run across and leave the new page behind them. */
+::view-transition { background: var(--blue); }
+::view-transition-old(root), ::view-transition-new(root) { mix-blend-mode: normal; }
+::view-transition-old(root) { animation: leave .45s linear both; }
+::view-transition-new(root) { animation: enter .45s linear .12s both; }
+.quick::view-transition { background: none; }
+.quick::view-transition-old(root) { animation: none; }
+.quick::view-transition-new(root) { animation: fade .15s both; }
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+}
+@keyframes leave {
+  0% { clip-path: polygon(100% 0, 0% 0%, 0% 20%, 0% 20%, 0% 40%, 0% 40%, 0% 60%, 0% 60%, 0% 80%, 0% 80%, 0% 100%, 100% 100%); animation-timing-function: ease-in; }
+  50% { clip-path: polygon(100% 0, 70% 0%, 70% 20%, 30% 20%, 30% 40%, 85% 40%, 85% 60%, 15% 60%, 15% 80%, 55% 80%, 55% 100%, 100% 100%); animation-timing-function: ease-out; }
+  100% { clip-path: polygon(100% 0, 100% 0%, 100% 20%, 100% 20%, 100% 40%, 100% 40%, 100% 60%, 100% 60%, 100% 80%, 100% 80%, 100% 100%, 100% 100%); }
+}
+@keyframes enter {
+  0% { clip-path: polygon(0 0, 0% 0%, 0% 20%, 0% 20%, 0% 40%, 0% 40%, 0% 60%, 0% 60%, 0% 80%, 0% 80%, 0% 100%, 0 100%); animation-timing-function: ease-in; }
+  50% { clip-path: polygon(0 0, 70% 0%, 70% 20%, 30% 20%, 30% 40%, 85% 40%, 85% 60%, 15% 60%, 15% 80%, 55% 80%, 55% 100%, 0 100%); animation-timing-function: ease-out; }
+  100% { clip-path: polygon(0 0, 100% 0%, 100% 20%, 100% 20%, 100% 40%, 100% 40%, 100% 60%, 100% 60%, 100% 80%, 100% 80%, 100% 100%, 0 100%); }
+}
+@keyframes fade { from { opacity: 0; } }
+@keyframes arrive { 0%, 30% { color: var(--link); } }
+
 @media (max-width: 600px) {
   .code pre { padding-top: 50px; }
   .top { gap: 0 16px; font-size: 16px; }

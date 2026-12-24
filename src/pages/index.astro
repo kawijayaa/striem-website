@@ -29,9 +29,9 @@ const formats = [
 <Base title="Striem: query log files in KQL" description="Striem is a desktop app for Linux, with a Windows preview, that opens JSON, CSV, EVTX, Zeek, IIS and text logs and queries them in KQL, offline. There's also a server for running CTFs." bare>
   <main id="main">
     <div class="scene">
-      <Pile columns={columns} />
+      <Pile columns={columns} start={Math.min(...times)} step={STEP} />
       <section class="hero" data-keep="0 1 2 3">
-        <h1>Point KQL at a&nbsp;pile of&nbsp;logs</h1>
+        <h1>{["Point ", "KQL ", "at ", "a\u00a0", "pile ", "of\u00a0", "logs"].map((word, i) => <><span style={`--i: ${i}`}>{word.trim()}</span>{word.slice(word.trim().length)}</>)}</h1>
         <div class="lede">
           <p>Striem is a desktop app that opens log files and lets you query them in KQL, offline.</p>
           <p class="act">{downloads.map(([system, url], i) => <><a class:list={["button", i > 0 && "line"]} href={url}>Download for {system}</a>{" "}</>)}</p>
@@ -111,6 +111,16 @@ const formats = [
   h1, h2 { font-stretch: 125%; font-weight: 900; letter-spacing: -.045em; line-height: .9; }
   h1 { font-size: clamp(50px, min(11.6vw, 16.5vh), 230px); }
   @media (min-height: 800px) { h1 { font-size: clamp(50px, min(11.6vw, 19vh), 230px); } }
+  /* On load each word of the headline starts as a bar, which then moves off it. */
+  @media (prefers-reduced-motion: no-preference) {
+    h1 span { background: linear-gradient(var(--blue), var(--blue)) no-repeat 0 58% / 0 66%; animation: word .8s calc(var(--i) * 70ms) backwards; }
+  }
+  @keyframes word {
+    0% { color: transparent; background-position: 0 58%; background-size: 0 66%; animation-timing-function: cubic-bezier(.3, 0, .2, 1); }
+    45% { color: transparent; background-position: 0 58%; background-size: 100% 66%; }
+    46% { color: var(--ink); background-position: 100% 58%; background-size: 100% 66%; animation-timing-function: cubic-bezier(.5, 0, .2, 1); }
+    100% { color: var(--ink); background-position: 100% 58%; background-size: 0 66%; }
+  }
   h2 { font-size: clamp(42px, 8.4vw, 168px); }
   .button { display: inline-block; padding: 13px 24px; margin: 4px 8px 4px 0; background: #fff; color: #0b0c0e; border: 2px solid #fff; font-weight: 700; text-decoration: none; }
   .button.line { background: var(--bg); color: #fff; }
@@ -124,7 +134,7 @@ const formats = [
   .lede { display: grid; grid-template-columns: minmax(0, 34em) auto; justify-content: space-between; align-items: center; gap: 16px 40px; margin-top: 28px; font-size: clamp(18px, 1.5vw, 23px); }
   .lede p { margin: 0; }
   .act { font-size: 17px; }
-  .note { position: absolute; right: var(--side); top: 60svh; max-width: 19em; margin: 0; font-size: 16px; }
+  .note { position: absolute; right: var(--side); top: 60svh; max-width: 19em; margin: 0; font-size: 16px; font-variant-numeric: tabular-nums; }
   .scene h2 b { color: var(--link); font-weight: inherit; }
   pre.big { background: none; padding: 0; margin-top: 28px; font-size: clamp(17px, min(2.6vw, 4.2vh), 46px); line-height: 1.3; }
   pre.big s { text-decoration: none; color: var(--shiki-token-string); }

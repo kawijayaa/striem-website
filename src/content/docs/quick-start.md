@@ -5,7 +5,7 @@ order: 4
 group: For a CTF
 ---
 
-This is the server for CTFs. If you just want to look through some logs, get the [desktop app](/docs/desktop) instead.
+This is the server for CTFs. If you just want to look through some logs, get the [desktop app](/docs/desktop/) instead.
 
 You'll need [Docker](https://docs.docker.com/get-started/get-docker/). The sample is a fictional break-in at a company called Harbour Lane, small enough to load in a second.
 
@@ -74,7 +74,7 @@ For the second question, look for the same address with a `Result` of `Success`.
 
 ## Stop it
 
-Press <kbd>Ctrl+C</kbd> in the terminal. Your answers go with the container, because of `--rm`. If you want to keep them, use the [longer command](/docs/reference#a-long-running-container) that stores its data in a volume.
+Press <kbd>Ctrl+C</kbd> in the terminal. Your answers go with the container, because of `--rm`. If you want to keep them, use the [longer command](/docs/reference/#a-long-running-container) that stores its data in a volume.
 
 ## If it doesn't start
 

@@ -7,7 +7,7 @@ group: For a CTF
 
 ## Write the questions
 
-Questions go in the same [manifest](/docs/datasets) as your logs:
+Questions go in the same [manifest](/docs/datasets/) as your logs:
 
 ```yaml
 challengeName: Harbour Lane

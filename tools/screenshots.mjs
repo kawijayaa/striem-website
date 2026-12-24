@@ -29,7 +29,7 @@ await Promise.all([
     await page.waitForTimeout(500);
     await page.screenshot({ path: "src/assets/tasks.png" });
   })(),
-  ...[["", "share"], ["/ctf", "share-ctf"]].map(async ([path, name]) => {
+  ...[["", "share"], ["/ctf/", "share-ctf"]].map(async ([path, name]) => {
     const page = await browser.newPage({ viewport: { width: 1200, height: 630 } });
     await page.goto(site + path);
     await page.evaluate(() => document.fonts.ready);

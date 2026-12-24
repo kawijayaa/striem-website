@@ -25,7 +25,7 @@ const sections = [...install, ...headings.filter((h) => h.depth === 2), ...lists
             <ul>
               {pages.filter((p) => p.data.group === group).map((p) => (
                 <li>
-                  <a href={`/docs/${p.id}`} aria-current={p.id === page.id ? "page" : undefined}>{p.data.title}</a>
+                  <a href={`/docs/${p.id}/`} aria-current={p.id === page.id ? "page" : undefined}>{p.data.title}</a>
                   {p.id === page.id && <ul>{sections.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ul>}
                 </li>
               ))}
@@ -39,7 +39,7 @@ const sections = [...install, ...headings.filter((h) => h.depth === 2), ...lists
       {page.id === "desktop" && <DesktopInstall />}
       <Content />
       {page.id === "kql" && <KqlLists />}
-      {next && <p class="after">Next: <a href={`/docs/${next.id}`}>{next.data.title}</a></p>}
+      {next && <p class="after">Next: <a href={`/docs/${next.id}/`}>{next.data.title}</a></p>}
     </main>
   </div>
 </Base>

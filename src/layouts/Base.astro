@@ -7,8 +7,8 @@ import { repo } from "../release.mjs";
 interface Props { title: string; description: string; bare?: boolean; share?: string }
 const { title, description, bare = false, share = "/share.png" } = Astro.props;
 const url = new URL(Astro.url.pathname, Astro.site);
-const here = Astro.url.pathname.replace(/\/$/, "");
-const links = [["/ctf", "For CTFs"], ["/docs/desktop", "Guide"], [repo, "GitHub"]];
+const here = Astro.url.pathname;
+const links = [["/ctf/", "For CTFs"], ["/docs/desktop/", "Guide"], [repo, "GitHub"]];
 ---
 <!doctype html>
 <html lang="en">

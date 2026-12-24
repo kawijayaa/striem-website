@@ -5,7 +5,7 @@ order: 6
 group: For a CTF
 ---
 
-This is how you load logs on the server. The [desktop app](/docs/desktop#open-files) doesn't need any of it.
+This is how you load logs on the server. The [desktop app](/docs/desktop/#open-files) doesn't need any of it.
 
 To load your own, put them in a folder with a YAML file that lists them. That file is the manifest, and a small one looks like this:
 
@@ -27,7 +27,7 @@ datasets:
     timestampPath: eventTime
 ```
 
-Then run the command from the [quick start](/docs/quick-start) with your folder instead of `striem-sample`, and your manifest's name in `STRIEM_CONFIG`. If you leave out `questions` and `flag`, as here, you just get the workspace.
+Then run the command from the [quick start](/docs/quick-start/) with your folder instead of `striem-sample`, and your manifest's name in `STRIEM_CONFIG`. If you leave out `questions` and `flag`, as here, you just get the workspace.
 
 ## Dataset settings
 
@@ -125,7 +125,7 @@ One malformed record or bad timestamp is enough to stop the import, and the erro
 
 You'll see how many were skipped in Striem's log.
 
-Files over 4 GiB (after decompression) are refused unless you raise [`STRIEM_MAX_INPUT_BYTES`](/docs/reference#environment-variables). Single records can't be larger than 4 MiB.
+Files over 4 GiB (after decompression) are refused unless you raise [`STRIEM_MAX_INPUT_BYTES`](/docs/reference/#environment-variables). Single records can't be larger than 4 MiB.
 
 ## Changing the files
 

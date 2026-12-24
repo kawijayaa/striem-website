@@ -9,7 +9,7 @@ group: On your computer
 
 Drop log files on the window or use **Open files…**. You can also pass them on the command line.
 
-Striem guesses the format and the time field, then shows you the first few records before it imports anything. If the `TimeGenerated` column looks wrong, or anything else does, you can change it there. The settings mean the same as they do [in a manifest](/docs/datasets#dataset-settings).
+Striem guesses the format and the time field, then shows you the first few records before it imports anything. If the `TimeGenerated` column looks wrong, or anything else does, you can change it there. The settings mean the same as they do [in a manifest](/docs/datasets/#dataset-settings).
 
 ![The window for opening three files, with the table name, format and time field filled in and the first records below.](../../assets/desktop.png)
 

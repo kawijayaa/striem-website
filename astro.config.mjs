@@ -8,6 +8,9 @@ const site = process.env.SITE_URL || "https://striem.k3ng.xyz";
 export default defineConfig({
   integrations: [{ name: "release", hooks: { "astro:build:start": check } }],
   site,
+  // Hosts redirect /ctf to /ctf/, so links have the slash. This makes one
+  // without it fail in the dev server.
+  trailingSlash: "always",
   markdown: {
     shikiConfig: {
       theme,

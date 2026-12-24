@@ -72,7 +72,7 @@ const formats = [
     <section class="reads">
       <h2 class="small">It reads</h2>
       <ul>{formats.map(([name, text]) => <li><strong>{name}</strong><span>{text}</span></li>)}</ul>
-      <p>Gzipped files work too. A broken record stops the import with an error saying where it is, unless you tell Striem to skip it. <a href="/docs/desktop#open-files">Opening files</a></p>
+      <p>Gzipped files work too. A broken record stops the import with an error saying where it is, unless you tell Striem to skip it. <a href="/docs/desktop/#open-files">Opening files</a></p>
     </section>
 
     <section class="ctf">
@@ -82,7 +82,7 @@ const formats = [
         <div>
           <p>There's a server version for that. Players open it in their browser, work through your questions and get a flag at the end.</p>
           <p>It works without questions too, if you just want your team looking at the same logs.</p>
-          <p><a class="button" href="/ctf">Striem for CTFs</a></p>
+          <p><a class="button" href="/ctf/">Striem for CTFs</a></p>
         </div>
       </div>
     </section>
@@ -93,14 +93,14 @@ const formats = [
         <li>Live ingestion or alerts. It only reads the files you open.</li>
         <li>macOS. The app is for 64-bit Linux, with a preview for Windows.</li>
         <li>Long queries. They're cut off after 5 seconds, and you see at most 1,000 rows or 4 MiB. Exporting gets you every row, and can take ten minutes.</li>
-        <li><code>reduce</code>, <code>hll</code> and <a href="/docs/kql">a few other bits of KQL</a>.</li>
+        <li><code>reduce</code>, <code>hll</code> and <a href="/docs/kql/">a few other bits of KQL</a>.</li>
       </ul>
     </section>
 
     <section class="start" id="get">
       <h2>Get Striem</h2>
       <p class="act">{downloads.map(([system, url]) => <><a class="button" href={url}>Download for {system}</a>{" "}</>)}</p>
-      <p>The Windows version is a preview that hasn't been tried on a real PC yet, and Windows will warn you that the installer isn't signed. On Linux you'll need Ubuntu 24.04, Debian 13, Fedora 40 or newer. More in the <a href="/docs/desktop#install">install notes</a>.</p>
+      <p>The Windows version is a preview that hasn't been tried on a real PC yet, and Windows will warn you that the installer isn't signed. On Linux you'll need Ubuntu 24.04, Debian 13, Fedora 40 or newer. More in the <a href="/docs/desktop/#install">install notes</a>.</p>
       <p>If you don't have any logs handy, download <a href="/sample/signins.ndjson" download>signins.ndjson</a>, <a href="/sample/processes.csv" download>processes.csv</a> and <a href="/sample/proxy.log" download>proxy.log</a> and open them together. They're from a made-up break-in.</p>
     </section>
   </main>

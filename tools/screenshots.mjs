@@ -10,8 +10,8 @@ await Promise.all([["", "share"], ["/ctf/", "share-ctf"]].map(async ([path, name
   const page = await browser.newPage({ viewport: { width: 1200, height: 630 }, reducedMotion: "reduce" });
   await page.goto(site + path);
   await page.evaluate(() => document.fonts.ready);
-  // Buttons do nothing in a picture.
-  await page.addStyleTag({ content: ".act { visibility: hidden }" });
+  // Buttons do nothing in a picture, and without them the note fits.
+  await page.addStyleTag({ content: ".act { display: none !important } .note { display: block !important }" });
   await page.screenshot({ path: `public/${name}.png` });
 }));
 await browser.close();

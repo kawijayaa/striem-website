@@ -53,6 +53,7 @@ Netlify build hook. These still need a person:
    `guide/workspaces.png` show the desktop app and are taken by hand.
 4. Once somebody has tried the app on Windows, take the preview notes out of
    `src/release.mjs`, `src/pages/index.astro` and
-   `src/components/DesktopInstall.astro`.
+   `src/components/DesktopInstall.astro`, and retake `.github/screenshot.png`
+   by hand.
 
 `tools/make-sample.py` generates the sample logs. Everything in them is made up.

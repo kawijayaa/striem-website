@@ -57,7 +57,7 @@ Open [localhost:8080](http://localhost:8080) once the log says `msg=ready`. You 
 
 ## Answer the first question
 
-The questions are under **Tasks**, and the first one wants the IP address that failed to sign in to every account. Paste this into the editor and press <kbd>Ctrl+Enter</kbd>:
+The questions are under **Tasks**, and the first one wants the IP address that failed to sign in to every account. Replace what's in the editor with this and press <kbd>Ctrl+Enter</kbd>:
 
 ```kusto
 SignIns

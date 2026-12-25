@@ -66,7 +66,7 @@ const links = [["/ctf/", "For CTFs"], ["/docs/desktop/", "Guide"], [repo, "GitHu
             pre.animate?.({ backgroundColor: ["#2563eb", getComputedStyle(pre).backgroundColor] }, { duration: still.matches ? 0 : 450, easing: "ease-out" });
           } catch {
             getSelection()?.selectAllChildren(pre);
-            button.textContent = "Press Ctrl+C";
+            button.textContent = "Selected, not copied";
           }
           setTimeout(() => (button.textContent = "Copy"), 2000);
         });

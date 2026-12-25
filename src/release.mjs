@@ -13,7 +13,9 @@ async function latest() {
   return found[1];
 }
 
-export const version = process.env.STRIEM_VERSION || (await latest());
+// The config and the pages each load this file, so the first keeps its answer
+// for the second.
+export const version = (process.env.STRIEM_VERSION ||= await latest());
 
 const file = (name) => `${repo}/releases/download/v${version}/Striem-${version}-${name}`;
 export const downloads = [["Linux", file("x86_64.AppImage")], ["Windows (preview)", file("x64-setup.exe")]];

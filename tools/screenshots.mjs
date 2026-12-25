@@ -30,7 +30,7 @@ await Promise.all([
     await page.screenshot({ path: "src/assets/tasks.png" });
   })(),
   ...[["", "share"], ["/ctf/", "share-ctf"]].map(async ([path, name]) => {
-    const page = await browser.newPage({ viewport: { width: 1200, height: 630 } });
+    const page = await browser.newPage({ viewport: { width: 1200, height: 630 }, reducedMotion: "reduce" });
     await page.goto(site + path);
     await page.evaluate(() => document.fonts.ready);
     // The buttons change when the app is released, and do nothing in a picture.

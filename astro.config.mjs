@@ -19,7 +19,7 @@ export default defineConfig({
       // changes, instead of using Astro's cache.
       transformers: [{
         name: `striem-${version}`,
-        preprocess: (code) => code.replaceAll("SITE/", `${site}/`).replaceAll("LATEST", version),
+        preprocess: (code) => code.replaceAll("SITE/", new URL("/", site).href).replaceAll("LATEST", version),
       }],
     },
   },

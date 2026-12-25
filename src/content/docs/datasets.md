@@ -55,7 +55,7 @@ Events
 | summarize count() by Source
 ```
 
-Everything in a CSV comes through as a string, so convert numbers before you sort or compare them: `sort by tolong(Bytes) desc`.
+Numbers in a CSV come through as strings, so convert them before you sort or compare them: `sort by tolong(Bytes) desc`.
 
 ## Formats
 

@@ -95,7 +95,7 @@ You can fit more teams on a host than those numbers suggest, because an idle ins
 
 Queries can't touch the network, the filesystem or another team's instance. If someone writes one that eats all the memory, only that query dies.
 
-Each client can pull 50 MiB of results every ten minutes, so it takes a long time to copy a big dataset out. You can change that with `STRIEM_RESULT_BUDGET_MB`.
+Each client can pull 50 MiB of results every ten minutes, so it takes a long time to copy a big dataset out. To change that, add `STRIEM_RESULT_BUDGET_MB` under `environment` in the Compose file.
 
 Striem also refuses requests from known AI crawlers and assistants. It goes by the user agent, which is easy to fake, so don't count on it to stop someone who's trying.
 

@@ -9,11 +9,14 @@ If you've written queries in Sentinel or Defender, you already know the language
 
 ## Not supported
 
-- `reduce`
+- `reduce`, `fork`, `facet` and `externaldata`
 - `sliding_window_counts`
 - `hll` and `tdigest` sketches
 - `declare query_parameters` and `declare pattern`
+- The `autocluster`, `basket` and `python` plugins for `evaluate`
 - Management commands, other than `.show tables`
+
+Those are the ones you're most likely to miss. A function that isn't listed further down won't work either.
 
 ## Limits
 
@@ -26,4 +29,4 @@ If you've written queries in Sentinel or Defender, you already know the language
 
 Queries that run out of time or memory can usually be saved by filtering earlier. Put the `where` before the `join` or `summarize`, and use `project` to keep only the columns you need.
 
-Everything below works in version 2.2.0. Look names up in Microsoft's [KQL reference](https://learn.microsoft.com/en-us/kusto/query/).
+Everything below works in version 2.2.0, and so do `find`, `print`, `range` and `datatable` at the start of a query. Look names up in Microsoft's [KQL reference](https://learn.microsoft.com/en-us/kusto/query/).

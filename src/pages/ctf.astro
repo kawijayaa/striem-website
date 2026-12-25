@@ -52,7 +52,7 @@ docker run --rm -p 127.0.0.1:8080:8080 \\
 
     <section class="players">
       <h2>What players see</h2>
-      <div class="tasks"><Image src={tasks} widths={[720, 1360, 2040, 2720]} sizes="(min-width: 821px) 92vw, 160vw" alt="The task drawer open over the workspace, asking which IP address failed to sign in to every account." /></div>
+      <div class="tasks"><Image src={tasks} widths={[720, 1360, 2040, 2720]} sizes="(min-width: 601px) 92vw, 160vw" alt="The task drawer open over the workspace, asking which IP address failed to sign in to every account." /></div>
     </section>
 
     <section class="start">
@@ -103,7 +103,7 @@ docker run --rm -p 127.0.0.1:8080:8080 \\
 <style>
   section { position: relative; padding-inline: var(--side); }
   h1, h2 { font-stretch: 125%; font-weight: 900; letter-spacing: -.045em; line-height: .92; }
-  h1 { font-size: clamp(50px, min(10.4vw, 16vh), 210px); }
+  h1 { font-size: clamp(min(50px, 14vw), min(10.4vw, 16vh), 210px); }
   h2 { font-size: clamp(42px, 6.4vw, 124px); }
   .button { display: inline-block; padding: 13px 24px; margin: 4px 8px 4px 0; background: #fff; color: #0b0c0e; border: 2px solid #fff; font-weight: 700; text-decoration: none; }
   .button.line { background: var(--bg); color: #fff; }
@@ -130,6 +130,9 @@ docker run --rm -p 127.0.0.1:8080:8080 \\
   .rows.done span:nth-child(2) i { transition-delay: .15s; }
   .rows.done span:nth-child(3) i { transition-delay: .3s; }
   @media (prefers-reduced-motion: reduce) { .rows i { transition: none !important; } }
+
+  /* On a short screen the flag would sit behind the text. */
+  @media (max-height: 400px), (max-width: 1240px) and (max-height: 630px) { .rows { display: none; } }
 
   .players { padding-block: clamp(56px, 8vw, 130px); }
   .tasks { margin-top: 40px; border: 1px solid var(--line); overflow: hidden; }

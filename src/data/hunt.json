@@ -1,28 +1,5 @@
 {
  "pile": {
-  "query": "SignIns\n| extend Attacker = Client.IP == \"203.0.113.45\", Failed = Result == \"Failure\"\n| summarize Ok = countif(not(Attacker) and not(Failed)), Failed = countif(not(Attacker) and Failed),\n    AttackerFailed = countif(Attacker and Failed), AttackerOk = countif(Attacker and not(Failed))\n    by TimeGenerated = bin(TimeGenerated, 10m)\n| sort by TimeGenerated asc",
-  "columns": [
-   {
-    "name": "TimeGenerated",
-    "type": "datetime"
-   },
-   {
-    "name": "Ok",
-    "type": "long"
-   },
-   {
-    "name": "Failed",
-    "type": "long"
-   },
-   {
-    "name": "AttackerFailed",
-    "type": "long"
-   },
-   {
-    "name": "AttackerOk",
-    "type": "long"
-   }
-  ],
   "rows": [
    [
     "2026-11-17T06:30:00Z",
@@ -566,21 +543,6 @@
   ]
  },
  "success": {
-  "query": "SignIns\n| where Client.IP == \"203.0.113.45\"\n| where Result == \"Success\"\n| project TimeGenerated, User, App",
-  "columns": [
-   {
-    "name": "TimeGenerated",
-    "type": "datetime"
-   },
-   {
-    "name": "User",
-    "type": "string"
-   },
-   {
-    "name": "App",
-    "type": "string"
-   }
-  ],
   "rows": [
    [
     "2026-11-17T09:26:41.2000000Z",

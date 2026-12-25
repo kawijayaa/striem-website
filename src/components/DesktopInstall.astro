@@ -1,7 +1,6 @@
 ---
 // The start of the desktop page.
 import { Code } from "astro:components";
-import { theme } from "../highlight.mjs";
 import { version, downloads, repo } from "../release.mjs";
 
 const name = `Striem-${version}-x86_64.AppImage`;
@@ -11,7 +10,7 @@ const name = `Striem-${version}-x86_64.AppImage`;
 <p>Download {version} for 64-bit {downloads.map(([system, url], i) => <>{i > 0 && " and "}<a href={url}>{system}</a></>)}. The <a href={`${repo}/releases/tag/v${version}`}>release</a> has checksums for both.</p>
 <h3>Linux</h3>
 <p>You'll need Ubuntu 24.04, Debian 13, Fedora 40 or something newer, for GTK 4.10 and WebKitGTK 6.0. If either is missing, the AppImage tells you what to install.</p>
-<Code code={`chmod +x ${name}\n./${name}`} lang="bash" theme={theme} />
+<Code code={`chmod +x ${name}\n./${name}`} lang="bash" theme="css-variables" />
 <p>Run it with <code>--install</code> to add it to your application menu, or <code>--remove</code> to take it out again.</p>
 <h3>Windows (preview)</h3>
 <p>The Windows version passes its tests on Windows, but nobody has tried the window on a real PC yet, so please <a href={`${repo}/issues`}>report</a> anything that looks off.</p>

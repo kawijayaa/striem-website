@@ -1,5 +1,4 @@
 import { defineConfig } from "astro/config";
-import { theme } from "./src/highlight.mjs";
 import { check, version } from "./src/release.mjs";
 
 // The address goes into canonical links, share previews and commands.
@@ -13,7 +12,7 @@ export default defineConfig({
   trailingSlash: "always",
   markdown: {
     shikiConfig: {
-      theme,
+      theme: "css-variables",
       // Commands in the guide write the site's address as SITE and Striem's
       // version as LATEST. Naming the version renders the guide again when it
       // changes, instead of using Astro's cache.

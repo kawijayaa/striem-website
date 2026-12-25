@@ -2,7 +2,7 @@
 import { Image } from "astro:assets";
 import { Code } from "astro:components";
 import Base from "../layouts/Base.astro";
-import { theme } from "../highlight.mjs";
+import "../styles/landing.css";
 import { image, version } from "../release.mjs";
 import tasks from "../assets/tasks.png";
 
@@ -57,7 +57,7 @@ docker run --rm -p 127.0.0.1:8080:8080 \\
 
     <section class="start">
       <h2>A container per&nbsp;team</h2>
-      <Code code={teams} lang="bash" theme={theme} />
+      <Code code={teams} lang="bash" theme="css-variables" />
       <p>Each one has its own access key and progress. The key goes in the link you hand out, so players don't need accounts. Plan for 3 GB of memory per team, though an idle instance uses less than 100 MB.</p>
       <p><a href="/docs/ctf/#give-each-team-its-own">The whole setup, with HTTPS</a></p>
     </section>
@@ -74,7 +74,7 @@ docker run --rm -p 127.0.0.1:8080:8080 \\
 
     <section class="start" id="sample">
       <h2>Play the sample</h2>
-      <Code code={run} lang="bash" theme={theme} />
+      <Code code={run} lang="bash" theme="css-variables" />
       <p>You'll need Docker. The sample is four text files, and you can <a href="/docs/quick-start/#get-the-sample">read them first</a>. Once it's running, open <a href="http://localhost:8080">localhost:8080</a> and press Tasks. On Windows, use the commands in the <a href="/docs/quick-start/">guide</a>.</p>
     </section>
   </main>
@@ -101,23 +101,15 @@ docker run --rm -p 127.0.0.1:8080:8080 \\
 </script>
 
 <style>
-  section { position: relative; padding-inline: var(--side); }
   h1, h2 { font-stretch: 125%; font-weight: 900; letter-spacing: -.045em; line-height: .92; }
   h1 { font-size: clamp(min(50px, 14vw), min(10.4vw, 16vh), 210px); }
   h2 { font-size: clamp(42px, 6.4vw, 124px); }
-  .button { display: inline-block; padding: 13px 24px; margin: 4px 8px 4px 0; background: #fff; color: #0b0c0e; border: 2px solid #fff; font-weight: 700; text-decoration: none; }
-  .button.line { background: var(--bg); color: #fff; }
-  .button:hover { background: var(--blue); border-color: var(--blue); color: #fff; }
 
-  .scene { position: relative; }
   .scene section { min-height: 92svh; padding-top: 8vh; }
   .scene section:last-of-type { min-height: 100svh; }
   .scene .hero { min-height: 100svh; padding-top: 92px; }
   .scene h2 { max-width: 15em; font-size: clamp(36px, min(6vw, 10vh), 116px); }
   .scene section > p { max-width: 34em; margin: 24px 0 0; font-size: clamp(18px, 1.5vw, 23px); }
-  .lede { display: grid; grid-template-columns: minmax(0, 34em) auto; justify-content: space-between; align-items: center; gap: 16px 40px; margin-top: 28px; font-size: clamp(18px, 1.5vw, 23px); }
-  .lede p { margin: 0; }
-  .act { font-size: 17px; }
 
   .rows { position: absolute; inset: 0; pointer-events: none; user-select: none; }
   .rows div { position: sticky; top: 0; height: 100svh; }
@@ -138,16 +130,11 @@ docker run --rm -p 127.0.0.1:8080:8080 \\
   .tasks { margin-top: 40px; border: 1px solid var(--line); overflow: hidden; }
   .tasks img { width: 100%; aspect-ratio: 1360 / 480; object-fit: cover; object-position: top; }
 
-  .start { background: var(--blue); color: #fff; padding-block: clamp(56px, 7vw, 110px); }
-  .start h2 { margin-bottom: 32px; }
-  .start :global(pre) { font-size: clamp(16px, 1.5vw, 22px); padding: 28px; --shiki-background: #0b0c0e; }
+  .start :global(pre) { font-size: clamp(16px, 1.5vw, 22px); padding: 28px; --astro-code-background: #0b0c0e; }
   .start p { max-width: 44em; margin: 20px 0 0; }
   .start a { color: inherit; }
 
-  .pair { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 28px 5vw; align-items: start; }
-  .stops { padding-block: clamp(64px, 9vw, 150px); }
   .stops ul { margin: 0; padding-left: 1.1em; font-size: clamp(17px, 1.35vw, 20px); }
-  .stops li + li { margin-top: .8em; }
 
   @media (max-width: 820px) {
     .lede, .pair { grid-template-columns: minmax(0, 1fr); }

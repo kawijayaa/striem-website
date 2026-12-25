@@ -1,0 +1,15 @@
+/* Shared by the front page and the CTF page. It is not scoped, so only they
+   import it. */
+section { position: relative; padding-inline: var(--side); }
+.button { display: inline-block; padding: 13px 24px; margin: 4px 8px 4px 0; background: #fff; color: #0b0c0e; border: 2px solid #fff; font-weight: 700; text-decoration: none; }
+.button.line { background: var(--bg); color: #fff; }
+.button:hover { background: var(--blue); border-color: var(--blue); color: #fff; }
+.scene { position: relative; }
+.lede { display: grid; grid-template-columns: minmax(0, 34em) auto; justify-content: space-between; align-items: center; gap: 16px 40px; margin-top: 28px; font-size: clamp(18px, 1.5vw, 23px); }
+.lede p { margin: 0; }
+.act { font-size: 17px; }
+.pair { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 28px 5vw; align-items: end; }
+.stops { padding-block: clamp(64px, 9vw, 150px); align-items: start; }
+.stops li + li { margin-top: .8em; }
+.start { background: var(--blue); color: #fff; padding-block: clamp(56px, 7vw, 110px); }
+.start h2 { margin-bottom: 32px; }

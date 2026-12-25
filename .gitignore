@@ -4,3 +4,4 @@ dist/
 .vercel/
 .netlify/
 .env
+tools/auth-sample/auth.log

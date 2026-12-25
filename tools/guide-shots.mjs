@@ -1,7 +1,9 @@
-// Takes the guide's screenshots, in src/assets/guide, from two freshly started
-// Striems: one serving the sample, and one serving tools/auth-sample with
+// Takes the guide's screenshots, in src/assets/guide, and src/assets/tasks.png
+// from two freshly started Striems: one serving the sample, and one serving
+// tools/auth-sample, once make.py has written its log, with
 // STRIEM_ACCESS_KEY=guide-screenshots-key. The desktop ones are taken by hand.
 //
+//   python3 tools/auth-sample/make.py
 //   npm install --no-save playwright && npx playwright install chromium
 //   node tools/guide-shots.mjs http://localhost:8080 http://localhost:8081
 import { chromium } from "playwright";
@@ -14,6 +16,11 @@ const spray = `SignIns
 const attacker = `SignIns
 | where Client.IP == "203.0.113.45"
 | project TimeGenerated, User, Result, App, Client
+| sort by TimeGenerated desc`;
+const withAddress = `SignIns
+| where Client.IP == "203.0.113.45"
+| extend IP = tostring(Client.IP)
+| project TimeGenerated, User, Result, IP, Client
 | sort by TimeGenerated desc`;
 
 const browser = await chromium.launch();
@@ -44,6 +51,14 @@ const main = (page) => page.evaluate(() => {
 });
 
 await Promise.all([
+  (async () => {
+    const page = await open(sample, 1360, 800);
+    await write(page, withAddress);
+    await page.getByText("09:26:41").first().click();
+    await page.getByRole("button", { name: /Tasks/ }).click();
+    await page.waitForTimeout(500);
+    await save(page, "../tasks");
+  })(),
   (async () => {
     const page = await open(sample, 1100, 560);
     await write(page, spray);

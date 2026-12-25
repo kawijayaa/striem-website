@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Generates the sample incident in public/sample. Everything in it is made up:
-addresses are from the documentation ranges and domains end in .example.
+"""Generates the logs in public/sample. Everything in them is made up: addresses
+are from the documentation ranges and domains end in .example. The answers in
+challenge.yaml, which is edited by hand, have to match them.
 
     python3 tools/make-sample.py
 """
@@ -86,48 +87,6 @@ while t < at(17):
     t += timedelta(minutes=10, seconds=rng.uniform(-4, 4))
 request(at(10, 19, 2), VICTIM, "POST", C2, "/v1/upload", 200, 48_231_904)
 
-MANIFEST = """\
-# A made-up incident at Harbour Lane, for trying Striem.
-challengeName: Harbour Lane
-flag: striem{payroll_left_the_harbour}
-
-datasets:
-  - name: Identity provider sign-ins
-    table: SignIns
-    path: signins.ndjson
-    source: identity
-    timestampPath: CreatedAt
-  - name: Workstation process starts
-    table: Processes
-    path: processes.csv
-    sourcePath: Host
-    timestampPath: Started
-  - name: Web proxy
-    table: Proxy
-    path: proxy.log
-    source: proxy
-    pattern: '^(?P<Time>\\S+ \\S+) (?P<Host>\\S+) (?P<Method>\\S+) (?P<Site>\\S+) (?P<Path>\\S+) (?P<Status>\\d+) (?P<Bytes>\\d+)$'
-    timestampPath: Time
-    timestampFormat: 2006-01-02 15:04:05
-
-questions:
-  - id: spray-source
-    revision: 1
-    title: Find the password spray
-    prompt: Which IP address failed to sign in to every account?
-    acceptedAnswers: [203.0.113.45]
-  - id: compromised-user
-    revision: 1
-    title: Name the account
-    prompt: Which user did that address then sign in as?
-    acceptedAnswers: [iris.tan@harbourlane.example, iris.tan]
-  - id: persistence
-    revision: 1
-    title: Find what they left behind
-    prompt: What is the name of the scheduled task created on that user's workstation?
-    acceptedAnswers: [OneSync]
-"""
-
 OUT.mkdir(parents=True, exist_ok=True)
 signins.sort(key=lambda r: r[0]); procs.sort(key=lambda r: r[0]); proxy.sort(key=lambda r: r[0])
 rows = io.StringIO()
@@ -135,7 +94,6 @@ w = csv.writer(rows, lineterminator="\n")
 w.writerow(["Started", "Host", "User", "Parent", "Image", "CommandLine"])
 w.writerows((iso(r[0]), *r[1:]) for r in procs)
 files = {
-    "challenge.yaml": MANIFEST,
     "signins.ndjson": "".join(json.dumps(r) + "\n" for _, r in signins),
     "processes.csv": rows.getvalue(),
     "proxy.log": "".join(line + "\n" for _, line in proxy),

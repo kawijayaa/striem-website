@@ -1,6 +1,7 @@
 ---
 import { Image } from "astro:assets";
 import Base from "../layouts/Base.astro";
+import "../styles/landing.css";
 import Pile from "../components/Pile.astro";
 import hunt from "../data/hunt.json";
 import { downloads } from "../release.mjs";
@@ -107,7 +108,6 @@ const formats = [
 </Base>
 
 <style>
-  section { position: relative; padding-inline: var(--side); }
   h1, h2 { font-stretch: 125%; font-weight: 900; letter-spacing: -.045em; line-height: .9; }
   h1 { font-size: clamp(50px, min(11.6vw, 16.5vh), 230px); }
   @media (min-height: 800px) { h1 { font-size: clamp(50px, min(11.6vw, 19vh), 230px); } }
@@ -122,22 +122,14 @@ const formats = [
     100% { color: var(--ink); background-position: 100% 58%; background-size: 0 66%; }
   }
   h2 { font-size: clamp(42px, 8.4vw, 168px); }
-  .button { display: inline-block; padding: 13px 24px; margin: 4px 8px 4px 0; background: #fff; color: #0b0c0e; border: 2px solid #fff; font-weight: 700; text-decoration: none; }
-  .button.line { background: var(--bg); color: #fff; }
-  .button:hover { background: var(--blue); border-color: var(--blue); color: #fff; }
 
-  .scene { position: relative; }
   .scene h2 { font-size: clamp(42px, min(8.4vw, 14vh), 168px); }
-  .scene section { min-height: 100svh; padding-top: clamp(20px, 5vh, 60px); }
-  .scene section:not(.hero) { padding-top: 8vh; }
+  .scene section { min-height: 100svh; padding-top: 8vh; }
   .scene .hero { min-height: calc(100svh + 6vh); padding-top: 92px; }
-  .lede { display: grid; grid-template-columns: minmax(0, 34em) auto; justify-content: space-between; align-items: center; gap: 16px 40px; margin-top: 28px; font-size: clamp(18px, 1.5vw, 23px); }
-  .lede p { margin: 0; }
-  .act { font-size: 17px; }
   .note { position: absolute; right: var(--side); top: 60svh; max-width: 19em; margin: 0; font-size: 16px; font-variant-numeric: tabular-nums; }
   .scene h2 b { color: var(--link); font-weight: inherit; }
   pre.big { background: none; padding: 0; margin-top: 28px; font-size: clamp(17px, min(2.6vw, 4.2vh), 46px); line-height: 1.3; }
-  pre.big span { text-decoration: none; color: var(--shiki-token-string); }
+  pre.big span { text-decoration: none; color: var(--astro-code-token-string); }
   .scene table { width: auto; margin-top: 24px; font-size: clamp(15px, 1.7vw, 24px); font-weight: 650; }
   .scene td { border-color: var(--ink2); padding-right: clamp(14px, 3vw, 48px); }
 
@@ -160,7 +152,6 @@ const formats = [
   .reads span { font-size: clamp(17px, 1.5vw, 22px); }
   .reads p { margin: 28px 0 0; }
 
-  .pair { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 28px 5vw; align-items: end; }
   .pair h2, .start h2 { font-size: clamp(42px, 6.4vw, 124px); }
   .pair > div, .pair > ul { font-size: clamp(17px, 1.35vw, 20px); }
   .pair p:last-child { margin: 0; }
@@ -169,13 +160,8 @@ const formats = [
   .flag i:nth-of-type(2) { flex: .4; }
   .flag i:last-of-type { flex: 1.5; margin-right: .1em; }
 
-  .stops { padding-block: clamp(64px, 9vw, 150px); align-items: start; }
   .stops ul { margin: 0; padding-left: 1.1em; }
-  .stops li + li { margin-top: .8em; }
 
-  .start { background: var(--blue); color: #fff; padding-block: clamp(56px, 7vw, 110px); }
-  .start h2 { margin-bottom: 32px; }
-  .start :global(pre) { font-size: clamp(16px, 1.7vw, 25px); padding: 28px; --shiki-background: #0b0c0e; }
   .start p { max-width: 44em; margin: 20px 0; }
   .start p:last-child { margin-bottom: 0; }
   .start a:not(.button) { color: inherit; }
@@ -185,7 +171,6 @@ const formats = [
     .lede, .pair, .desk, .reads li { grid-template-columns: minmax(0, 1fr); }
     .reads li { padding-block: 14px; }
     .scene .hero { padding-top: 122px; }
-    .start :global(pre) { padding: 50px 18px 18px; }
     .scene table { font-size: 14px; }
     .scene td { padding-right: 10px; }
   }

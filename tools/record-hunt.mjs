@@ -2,7 +2,7 @@
 // what it answers to src/data/hunt.json. The page shows only recorded output.
 //
 //   node tools/record-hunt.mjs http://localhost:8080
-import { mkdir, writeFile } from "node:fs/promises";
+import { writeFile } from "node:fs/promises";
 
 const base = process.argv[2] ?? "http://localhost:8080";
 const queries = {
@@ -28,9 +28,8 @@ for (const [name, query] of Object.entries(queries)) {
   });
   const body = await response.json();
   if (!response.ok) throw new Error(`${name}: ${JSON.stringify(body)}`);
-  out[name] = { query, columns: body.columns, rows: body.rows };
+  out[name] = { rows: body.rows };
 }
-await mkdir("src/data", { recursive: true });
 await writeFile("src/data/hunt.json", JSON.stringify(out, null, 1) + "\n");
 
 // The KQL page lists what this version's schema reports.

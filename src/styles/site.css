@@ -14,21 +14,16 @@
   --ink2: #b3b7be;
   --link: #7dabff;
   --blue: #2563eb;
-  --on-blue: #fff;
   --ui: "Archivo Variable", "Helvetica Neue", Arial, sans-serif;
   --mono: Term, ui-monospace, Menlo, Consolas, monospace;
   --side: max(20px, 4vw);
-  --shiki-foreground: var(--ink);
-  --shiki-background: var(--bg2);
-  --shiki-token-keyword: #b9a8f7;
-  --shiki-token-string: #dfb98d;
-  --shiki-token-string-expression: var(--shiki-token-string);
-  --shiki-token-constant: #8bcfcf;
-  --shiki-token-function: var(--ink);
-  --shiki-token-parameter: var(--ink);
-  --shiki-token-punctuation: var(--ink);
-  --shiki-token-link: var(--ink);
-  --shiki-token-comment: #969ba3;
+  --astro-code-foreground: var(--ink);
+  --astro-code-background: var(--bg2);
+  --astro-code-token-keyword: #b9a8f7;
+  --astro-code-token-string: #dfb98d;
+  --astro-code-token-string-expression: var(--astro-code-token-string);
+  --astro-code-token-constant: #8bcfcf;
+  --astro-code-token-comment: #969ba3;
 }
 
 * { box-sizing: border-box; min-width: 0; }
@@ -36,7 +31,6 @@ html { scroll-padding-top: 20px; -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 var(--ui); }
 h1, h2, h3 { line-height: 1.12; text-wrap: balance; margin: 0; }
 h1, h2 { font-stretch: 118%; font-weight: 800; letter-spacing: -.025em; }
-h2 { font-size: clamp(28px, 3.2vw, 40px); }
 h3 { font-size: 20px; font-weight: 650; }
 p { margin: 0 0 1em; text-wrap: pretty; }
 a { color: var(--link); text-underline-offset: .18em; text-decoration-thickness: 1px; }
@@ -56,7 +50,6 @@ pre code { font-size: inherit; overflow-wrap: normal; }
 }
 .code button:hover { border-color: currentColor; }
 
-.scroll { overflow-x: auto; }
 table { border-collapse: collapse; width: 100%; font-size: 16px; font-variant-numeric: tabular-nums; }
 th, td { padding: 9px 20px 9px 0; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
 th { font-weight: 650; border-bottom-color: var(--ink2); }
